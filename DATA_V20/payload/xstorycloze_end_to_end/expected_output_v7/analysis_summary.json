@@ -1,0 +1,211 @@
+{
+  "absolute_margins": {
+    "contrasts": {
+      "HET_current": {
+        "bootstrap_standard_error": 0.29314603652525356,
+        "mean": 11.22688797285837,
+        "n_stories": 96,
+        "simultaneous_ci95": [
+          10.579216846530974,
+          11.874559099185765
+        ]
+      },
+      "HET_exact_zero": {
+        "bootstrap_standard_error": 0.3128412474087862,
+        "mean": 11.262586778873244,
+        "n_stories": 96,
+        "simultaneous_ci95": [
+          10.571401438376713,
+          11.953772119369775
+        ]
+      },
+      "HET_generic_only": {
+        "bootstrap_standard_error": 0.2966932419749332,
+        "mean": 10.788302897997013,
+        "n_stories": 96,
+        "simultaneous_ci95": [
+          10.132794645245735,
+          11.443811150748292
+        ]
+      },
+      "HET_matched_donor": {
+        "bootstrap_standard_error": 0.30218625783656583,
+        "mean": 11.103949602258112,
+        "n_stories": 96,
+        "simultaneous_ci95": [
+          10.436305187571273,
+          11.77159401694495
+        ]
+      },
+      "Qwen_current": {
+        "bootstrap_standard_error": 0.37183849703567307,
+        "mean": 14.992675759586199,
+        "n_stories": 96,
+        "simultaneous_ci95": [
+          14.171143048308235,
+          15.814208470864163
+        ]
+      },
+      "Qwen_exact_zero": {
+        "bootstrap_standard_error": 0.38396433729253365,
+        "mean": 14.779622388921164,
+        "n_stories": 96,
+        "simultaneous_ci95": [
+          13.931299083064753,
+          15.627945694777575
+        ]
+      },
+      "Qwen_generic_only": {
+        "bootstrap_standard_error": 0.37513946800690257,
+        "mean": 14.891710048238336,
+        "n_stories": 96,
+        "simultaneous_ci95": [
+          14.06288423618285,
+          15.720535860293822
+        ]
+      },
+      "Qwen_matched_donor": {
+        "bootstrap_standard_error": 0.38551636947412077,
+        "mean": 14.766601533495708,
+        "n_stories": 96,
+        "simultaneous_ci95": [
+          13.914849198057112,
+          15.618353868934303
+        ]
+      }
+    },
+    "critical_value": 2.2093804644416584
+  },
+  "bf16_grid_audit": {
+    "executed_inference_dtype": "torch.bfloat16",
+    "interpretation": "The audit reports numerical discretization; it does not replace a higher-precision rerun.",
+    "logits_cast_after_forward": "float32",
+    "raw_swap_level": {
+      "fraction_near_grid": 1.0,
+      "grid_spacing": 0.0625,
+      "n": 2304
+    },
+    "status": "POST_OUTCOME_NUMERICAL_DIAGNOSTIC",
+    "swap_averaged_story_path": {
+      "fraction_near_grid": 1.0,
+      "grid_spacing": 0.03125,
+      "n": 1152
+    }
+  },
+  "primary": {
+    "contrasts": {
+      "HET_current_minus_matched_donor": {
+        "bootstrap_standard_error": 0.07500409439150128,
+        "mean": 0.12293837060025832,
+        "n_stories": 96,
+        "simultaneous_ci95": [
+          -0.05219726807221235,
+          0.298074009272729
+        ]
+      },
+      "HET_minus_Qwen_interaction": {
+        "bootstrap_standard_error": 0.08053625831100442,
+        "mean": -0.1031358554902322,
+        "n_stories": 96,
+        "simultaneous_ci95": [
+          -0.29118917644582853,
+          0.08491746546536412
+        ]
+      },
+      "Qwen_current_minus_matched_donor": {
+        "bootstrap_standard_error": 0.0615358545348735,
+        "mean": 0.22607422609049055,
+        "n_stories": 96,
+        "simultaneous_ci95": [
+          0.08238712110435958,
+          0.3697613310766215
+        ]
+      }
+    },
+    "critical_value": 2.335014376126049
+  },
+  "primary_status": "PRESPECIFIED_BEFORE_REPORTED_EXECUTION",
+  "resamples": 10000,
+  "rows": 2304,
+  "schema": "xsc96_v7_reanalysis_v1",
+  "secondary": {
+    "contrasts": {
+      "HET_current_minus_generic": {
+        "bootstrap_standard_error": 0.06964070195204632,
+        "mean": 0.43858507486135606,
+        "n_stories": 96,
+        "simultaneous_ci95": [
+          0.25572468337846255,
+          0.6214454663442496
+        ]
+      },
+      "HET_current_minus_matched_donor": {
+        "bootstrap_standard_error": 0.07500409439150128,
+        "mean": 0.12293837060025832,
+        "n_stories": 96,
+        "simultaneous_ci95": [
+          -0.07400505011215756,
+          0.3198817913126742
+        ]
+      },
+      "HET_current_minus_zero": {
+        "bootstrap_standard_error": 0.05795113277868018,
+        "mean": -0.03569880601487493,
+        "n_stories": 96,
+        "simultaneous_ci95": [
+          -0.18786508995158097,
+          0.1164674779218311
+        ]
+      },
+      "HET_donor_minus_zero": {
+        "bootstrap_standard_error": 0.05154821481554841,
+        "mean": -0.15863717661513327,
+        "n_stories": 96,
+        "simultaneous_ci95": [
+          -0.2939908774997996,
+          -0.02328347573046699
+        ]
+      },
+      "Qwen_current_minus_generic": {
+        "bootstrap_standard_error": 0.05346030759790479,
+        "mean": 0.1009657113478627,
+        "n_stories": 96,
+        "simultaneous_ci95": [
+          -0.03940870335692079,
+          0.24134012605264618
+        ]
+      },
+      "Qwen_current_minus_matched_donor": {
+        "bootstrap_standard_error": 0.0615358545348735,
+        "mean": 0.22607422609049055,
+        "n_stories": 96,
+        "simultaneous_ci95": [
+          0.0644952911419362,
+          0.3876531610390449
+        ]
+      },
+      "Qwen_current_minus_zero": {
+        "bootstrap_standard_error": 0.04050746878833313,
+        "mean": 0.21305337066503327,
+        "n_stories": 96,
+        "simultaneous_ci95": [
+          0.10669011766801158,
+          0.319416623662055
+        ]
+      },
+      "Qwen_donor_minus_zero": {
+        "bootstrap_standard_error": 0.05583133917269295,
+        "mean": -0.013020855425457273,
+        "n_stories": 96,
+        "simultaneous_ci95": [
+          -0.15962105117251993,
+          0.13357934032160537
+        ]
+      }
+    },
+    "critical_value": 2.625768930485634
+  },
+  "secondary_status": "POST_OUTCOME_SECONDARY",
+  "seed": 2026080303,
+  "stories": 96
+}

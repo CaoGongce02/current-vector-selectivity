@@ -1,0 +1,16 @@
+{
+  "executed_inference_dtype": "torch.bfloat16",
+  "interpretation": "The audit reports numerical discretization; it does not replace a higher-precision rerun.",
+  "logits_cast_after_forward": "float32",
+  "raw_swap_level": {
+    "fraction_near_grid": 1.0,
+    "grid_spacing": 0.0625,
+    "n": 2304
+  },
+  "status": "POST_OUTCOME_NUMERICAL_DIAGNOSTIC",
+  "swap_averaged_story_path": {
+    "fraction_near_grid": 1.0,
+    "grid_spacing": 0.03125,
+    "n": 1152
+  }
+}

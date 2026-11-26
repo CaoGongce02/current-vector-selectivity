@@ -1,0 +1,15 @@
+{
+  "files": {
+    "r2_a025.jsonl": "1bda7eb8bfb1b768617057a7f56fcbc247bcf1ee8d8293b547f76ee094dd7792",
+    "r2_a10.jsonl": "2f649f84a09d5959dff4aac2f3118e58813315edaad8554344ba553a4656eb05",
+    "r4_a05.jsonl": "8b39a90e4b5d30aafb5eba3ba1ce49750cad92a27939ba304de5c61aa8b99e1f",
+    "r6_a05.jsonl": "e7246c6937e5203efc262e6a84734c256d088dec14e7bc62431ccdffb056ede4",
+    "r8_a05.jsonl": "f779066771c6817889043465f2c5bd12897a8fb48efb35bc219bb75f3c2fa88d"
+  },
+  "model": "deepseek_r1_distill_qwen_7b",
+  "phase": "sensitivity",
+  "physical_forwards": 7680,
+  "rows": 1920,
+  "status": "COMPLETED_PENDING_VERIFICATION",
+  "wall_seconds": 83.53679895401001
+}

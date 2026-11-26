@@ -1,0 +1,11 @@
+{
+  "files": {
+    "r2_a05.jsonl": "4b78e50eaff2376f3832a382919adb4d97b528c4299ee102118a12b98d31fbf4"
+  },
+  "model": "llama_3_2_3b_instruct",
+  "phase": "bridge",
+  "physical_forwards": 1536,
+  "rows": 384,
+  "status": "COMPLETED_PENDING_VERIFICATION",
+  "wall_seconds": 16.63811731338501
+}

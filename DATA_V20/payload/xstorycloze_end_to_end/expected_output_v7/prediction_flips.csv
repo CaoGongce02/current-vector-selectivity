@@ -1,0 +1,7 @@
+system,presentation,cells,current_only_correct,donor_only_correct,both_correct,both_wrong
+HET-3,canonical_ab,576,0,1,553,22
+HET-3,swapped_ba,576,0,0,560,16
+HET-3,all,1152,0,1,1113,38
+Qwen-aligned,canonical_ab,576,0,4,550,22
+Qwen-aligned,swapped_ba,576,2,5,544,25
+Qwen-aligned,all,1152,2,9,1094,47

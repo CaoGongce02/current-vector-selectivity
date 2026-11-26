@@ -1,0 +1,30 @@
+{
+  "schema": "xstorycloze_english96_public_payload_binding_v7",
+  "status": "PUBLIC_HASH_BOUND_INPUTS",
+  "materializer": "../reproduction/prepare_inputs.py",
+  "formation_instrument": {
+    "formation_256.jsonl": {
+      "sha256": "138e063314a39131b4b0ee86703f8ab3765200052c747da38e50b71fa7c7f155",
+      "rows": 256
+    },
+    "development_instrument_64.jsonl": {
+      "sha256": "160d089259bac958934db20e14847555c88ad897c0ecf62ba4bea27f0355b469",
+      "rows": 64
+    }
+  },
+  "confirmation": {
+    "confirmation_targets_96.jsonl": {
+      "sha256": "7e746bb6bf00f9911d113b0d7221588303ad54900848d4059b23657a01a8fa0e",
+      "rows": 96
+    },
+    "selected_assigned_donors_96.jsonl": {
+      "sha256": "fd8f333ed2925ca0bd4c028f916fea461d2538ef895387ce2d0d26d1b77c33b2",
+      "rows": 96
+    },
+    "donor_assignment": {
+      "path": "../data/matching/donor_assignment_id_only.jsonl",
+      "sha256": "8d648659e7350207223fa4df6f469361c8d15724adc3eaab3a3c7137b42f7f98",
+      "rows": 96
+    }
+  }
+}

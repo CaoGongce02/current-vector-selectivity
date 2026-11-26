@@ -1,0 +1,11 @@
+{
+  "files": {
+    "r2_a05.jsonl": "694ed9970641286c37af8f905dea130bfdfd64257f41e36bdc7f68c5181c08e3"
+  },
+  "model": "deepseek_r1_distill_qwen_7b",
+  "phase": "bridge",
+  "physical_forwards": 1536,
+  "rows": 384,
+  "status": "COMPLETED_PENDING_VERIFICATION",
+  "wall_seconds": 19.54153323173523
+}

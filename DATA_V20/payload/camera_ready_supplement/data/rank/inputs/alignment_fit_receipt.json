@@ -1,0 +1,42 @@
+{
+  "formation_reused": 256,
+  "model_forwards": 0,
+  "states": [
+    {
+      "array_sha256": "f9252f3a8ea713d69de51f80fb96001643576e032319f87e92a3de753cdb3b70",
+      "cohort": "HET-3",
+      "rank": 4,
+      "sha256": "55304dbb6b4e4cae319d10caaf3b995b552bcf72c16a15e36d9b22263f927777"
+    },
+    {
+      "array_sha256": "f198a900843b634798475186982fca7df527f2f37aa68f482594bfa170ef40eb",
+      "cohort": "HET-3",
+      "rank": 6,
+      "sha256": "e96a8819b92d5748ff5090e2c6e3a9a9b77f96eb24ef64157e2c8d44c92ba689"
+    },
+    {
+      "array_sha256": "90b41f50db2924c74450a014544d10ab8371f3c27f7b3052bdf64efd1375eb28",
+      "cohort": "HET-3",
+      "rank": 8,
+      "sha256": "3bb68bf8ae44d5f74bd6e77a536330b7f8d3d4fe6bdfa77d5c0ebf34d0e0e5ab"
+    },
+    {
+      "array_sha256": "7208f9f92f757d7f5084c651f8cb40c64ede0af8c461b47311c7c5fd1f1f33b3",
+      "cohort": "Qwen-aligned",
+      "rank": 4,
+      "sha256": "c8269744c4915b8933063fe0e1d4f4885c255986a1d45e9ccdc4d829f2a9f731"
+    },
+    {
+      "array_sha256": "38741c4ff8200b9ea5913da9e879bbe304cb86cae6f5ab9a240ccc416f0142e7",
+      "cohort": "Qwen-aligned",
+      "rank": 6,
+      "sha256": "cd4577f5dbb99fe20e02d4bdef3161c9a15aaf31bd8252bc1620c8315efc2dac"
+    },
+    {
+      "array_sha256": "f3e0a1aeb3c6a2c0472eb5f584ac5eb4e9906a854273abb626032fc37b15bce1",
+      "cohort": "Qwen-aligned",
+      "rank": 8,
+      "sha256": "b48ed41577252f54c04c7c18ebe9989b45afe7e903b8e55014aecc4cd6c36508"
+    }
+  ]
+}

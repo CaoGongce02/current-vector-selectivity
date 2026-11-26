@@ -1,0 +1,11 @@
+{
+  "files": {
+    "r2_a05.jsonl": "ee3a4af42e17e872ca592b7ad12fa117fe5eed846b3aedb0985f0aab096ac5e2"
+  },
+  "model": "qwen3_14b",
+  "phase": "bridge",
+  "physical_forwards": 1536,
+  "rows": 384,
+  "status": "COMPLETED_PENDING_VERIFICATION",
+  "wall_seconds": 35.860137939453125
+}

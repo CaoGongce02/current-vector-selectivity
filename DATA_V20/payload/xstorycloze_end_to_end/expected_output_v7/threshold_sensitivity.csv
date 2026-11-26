@@ -1,0 +1,10 @@
+threshold,contrast,classification
+0.05,HET_current_minus_matched_donor,INCONCLUSIVE
+0.05,Qwen_current_minus_matched_donor,POSITIVE
+0.05,HET_minus_Qwen_interaction,INCONCLUSIVE
+0.1,HET_current_minus_matched_donor,INCONCLUSIVE
+0.1,Qwen_current_minus_matched_donor,POSITIVE
+0.1,HET_minus_Qwen_interaction,INCONCLUSIVE
+0.15,HET_current_minus_matched_donor,INCONCLUSIVE
+0.15,Qwen_current_minus_matched_donor,POSITIVE
+0.15,HET_minus_Qwen_interaction,INCONCLUSIVE

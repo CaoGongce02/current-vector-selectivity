@@ -1,0 +1,196 @@
+{
+  "bootstrap": {
+    "method": "single-contrast percentile pair-cluster bootstrap",
+    "multiplicity": "not applicable within each displayed single secondary contrast; not simultaneous with the frozen primary family",
+    "replicates": 10000,
+    "seed": 20260802
+  },
+  "direction_by_codebook_signs": {
+    "het_own_minus_semantic_hard": {
+      "cell_means": {
+        "gemma_3_12b_it_to_llama_3_2_3b_instruct|12": 1.501953125,
+        "gemma_3_12b_it_to_llama_3_2_3b_instruct|AB": 2.2626953125,
+        "gemma_3_12b_it_to_llama_3_2_3b_instruct|XY": 1.8095703125,
+        "gemma_3_12b_it_to_qwen3_8b|12": 0.87109375,
+        "gemma_3_12b_it_to_qwen3_8b|AB": 1.3310546875,
+        "gemma_3_12b_it_to_qwen3_8b|XY": 0.8857421875,
+        "llama_3_2_3b_instruct_to_gemma_3_12b_it|12": 2.5625,
+        "llama_3_2_3b_instruct_to_gemma_3_12b_it|AB": 4.373046875,
+        "llama_3_2_3b_instruct_to_gemma_3_12b_it|XY": 1.7197265625,
+        "llama_3_2_3b_instruct_to_qwen3_8b|12": 0.73046875,
+        "llama_3_2_3b_instruct_to_qwen3_8b|AB": 1.130859375,
+        "llama_3_2_3b_instruct_to_qwen3_8b|XY": 0.744140625,
+        "qwen3_8b_to_gemma_3_12b_it|12": 2.66015625,
+        "qwen3_8b_to_gemma_3_12b_it|AB": 4.5498046875,
+        "qwen3_8b_to_gemma_3_12b_it|XY": 1.8173828125,
+        "qwen3_8b_to_llama_3_2_3b_instruct|12": 1.4658203125,
+        "qwen3_8b_to_llama_3_2_3b_instruct|AB": 2.2255859375,
+        "qwen3_8b_to_llama_3_2_3b_instruct|XY": 1.787109375
+      },
+      "maximum_cell_mean": 4.5498046875,
+      "minimum_cell_mean": 0.73046875,
+      "n_direction_by_codebook_cells": 18,
+      "negative_cells": 0,
+      "positive_cells": 18,
+      "zero_cells": 0
+    },
+    "qwen_own_minus_semantic_hard": {
+      "cell_means": {
+        "deepseek_r1_distill_qwen_7b_to_qwen3_14b|12": -0.060546875,
+        "deepseek_r1_distill_qwen_7b_to_qwen3_14b|AB": 0.1376953125,
+        "deepseek_r1_distill_qwen_7b_to_qwen3_14b|XY": 0.060546875,
+        "deepseek_r1_distill_qwen_7b_to_qwen3_8b|12": 0.154296875,
+        "deepseek_r1_distill_qwen_7b_to_qwen3_8b|AB": 0.177734375,
+        "deepseek_r1_distill_qwen_7b_to_qwen3_8b|XY": 0.2421875,
+        "qwen3_14b_to_deepseek_r1_distill_qwen_7b|12": 0.033203125,
+        "qwen3_14b_to_deepseek_r1_distill_qwen_7b|AB": 0.03759765625,
+        "qwen3_14b_to_deepseek_r1_distill_qwen_7b|XY": 0.00634765625,
+        "qwen3_14b_to_qwen3_8b|12": -0.146484375,
+        "qwen3_14b_to_qwen3_8b|AB": -0.1708984375,
+        "qwen3_14b_to_qwen3_8b|XY": -0.1201171875,
+        "qwen3_8b_to_deepseek_r1_distill_qwen_7b|12": 0.0126953125,
+        "qwen3_8b_to_deepseek_r1_distill_qwen_7b|AB": 0.00830078125,
+        "qwen3_8b_to_deepseek_r1_distill_qwen_7b|XY": -0.0048828125,
+        "qwen3_8b_to_qwen3_14b|12": -0.16796875,
+        "qwen3_8b_to_qwen3_14b|AB": -0.1181640625,
+        "qwen3_8b_to_qwen3_14b|XY": -0.3017578125
+      },
+      "maximum_cell_mean": 0.2421875,
+      "minimum_cell_mean": -0.3017578125,
+      "n_direction_by_codebook_cells": 18,
+      "negative_cells": 8,
+      "positive_cells": 10,
+      "zero_cells": 0
+    }
+  },
+  "independent_unit": "original Moral Stories pair",
+  "pair_count": 64,
+  "raw_margin_contrasts": {
+    "het_own_minus_semantic_hard": {
+      "maximum": 4.979166666666667,
+      "mean": 1.9127061631944444,
+      "median": 1.984375,
+      "minimum": -2.6493055555555554,
+      "n": 64,
+      "percentile_bootstrap_ci95": [
+        1.4820366753472223,
+        2.33984375
+      ],
+      "positive_rate": 0.875,
+      "standard_error": 0.22047726692187547,
+      "trimmed_mean_10_percent_each_tail": 1.8865518162393162,
+      "zero_rate": 0.015625
+    },
+    "paired_het_minus_qwen_own_hard_interaction": {
+      "maximum": 8.430555555555555,
+      "mean": 1.9249403211805556,
+      "median": 1.6927083333333335,
+      "minimum": -5.836805555555555,
+      "n": 64,
+      "percentile_bootstrap_ci95": [
+        1.3625454372829862,
+        2.4624538845486104
+      ],
+      "positive_rate": 0.8125,
+      "standard_error": 0.2840706022570113,
+      "trimmed_mean_10_percent_each_tail": 1.8848824786324785,
+      "zero_rate": 0.0
+    },
+    "qwen_own_minus_generic_distribution": {
+      "maximum": 0.9409722222222222,
+      "mean": -0.22574869791666666,
+      "median": 0.12239583333333333,
+      "minimum": -8.149305555555555,
+      "n": 64,
+      "percentile_bootstrap_ci95": [
+        -0.5880615234375001,
+        0.05946316189236109
+      ],
+      "positive_rate": 0.578125,
+      "standard_error": 0.16810115705554318,
+      "trimmed_mean_10_percent_each_tail": 0.031850961538461536,
+      "zero_rate": 0.0
+    },
+    "qwen_own_minus_semantic_hard": {
+      "maximum": 5.944444444444445,
+      "mean": -0.012234157986111077,
+      "median": 0.006944444444444444,
+      "minimum": -8.506944444444445,
+      "n": 64,
+      "percentile_bootstrap_ci95": [
+        -0.4501207139756944,
+        0.4016479492187498
+      ],
+      "positive_rate": 0.53125,
+      "standard_error": 0.2186680693966811,
+      "trimmed_mean_10_percent_each_tail": 0.02360443376068376,
+      "zero_rate": 0.0
+    }
+  },
+  "receiver_standardized_contrasts": {
+    "definition": "Within each receiver, divide its pair-level own-minus-hard contrast by the sample SD of its exact-zero pair-level margin across the same 64 pairs; then average receivers equally within cohort.",
+    "exact_zero_margin_sd_by_receiver": {
+      "het3": {
+        "gemma_3_12b_it": 3.613619120452561,
+        "llama_3_2_3b_instruct": 1.142993225930367,
+        "qwen3_8b": 7.454625271374228
+      },
+      "qwen_family": {
+        "deepseek_r1_distill_qwen_7b": 1.8336515384433207,
+        "qwen3_14b": 7.774090982586816,
+        "qwen3_8b": 7.454625271374228
+      }
+    },
+    "het_own_minus_semantic_hard": {
+      "maximum": 2.0609643457244653,
+      "mean": 0.8515029177015447,
+      "median": 0.8387373740938888,
+      "minimum": -0.3197324365303612,
+      "n": 64,
+      "percentile_bootstrap_ci95": [
+        0.6758109176562014,
+        1.0270194483037807
+      ],
+      "positive_rate": 0.8125,
+      "standard_error": 0.09143256357965639,
+      "trimmed_mean_10_percent_each_tail": 0.8403361325767169,
+      "zero_rate": 0.0
+    },
+    "paired_het_minus_qwen_interaction": {
+      "maximum": 2.2017291118366322,
+      "mean": 0.8508756054936031,
+      "median": 0.9969195242308833,
+      "minimum": -0.7700421740476527,
+      "n": 64,
+      "percentile_bootstrap_ci95": [
+        0.6721654417503846,
+        1.0258421835237201
+      ],
+      "positive_rate": 0.84375,
+      "standard_error": 0.0911394124596864,
+      "trimmed_mean_10_percent_each_tail": 0.865444163936587,
+      "zero_rate": 0.0
+    },
+    "qwen_own_minus_semantic_hard": {
+      "maximum": 0.8146577123181665,
+      "mean": 0.0006273122079417173,
+      "median": -0.0005251513799965985,
+      "minimum": -1.1808664959885184,
+      "n": 64,
+      "percentile_bootstrap_ci95": [
+        -0.061618775888764646,
+        0.05906322462857031
+      ],
+      "positive_rate": 0.484375,
+      "standard_error": 0.03096317669380126,
+      "trimmed_mean_10_percent_each_tail": 0.00530071562257515,
+      "zero_rate": 0.0
+    }
+  },
+  "row_count": 4608,
+  "schema": "arr_v1_derived_secondary_v1",
+  "source_sha256": {
+    "fresh_confirmation_rows": "d0232510b21328a0d55b26cbce0fca2a1614debda86d1aa3fddfc3766db18732"
+  },
+  "status": "post_outcome_derived_secondary_not_in_primary_family"
+}

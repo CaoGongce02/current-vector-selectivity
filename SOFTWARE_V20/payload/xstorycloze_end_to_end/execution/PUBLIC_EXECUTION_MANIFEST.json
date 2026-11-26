@@ -1,0 +1,27 @@
+{
+  "schema": "xstorycloze_english96_public_execution_manifest_v1",
+  "status": "EXECUTED_RELEASE_CONFIGURATION",
+  "public_entry": "scripts/run_reproduction.py",
+  "configuration": "release_execution_config_v7.json",
+  "payload_binding": "public_payload_binding_v7.json",
+  "vendored_alignment": "vendor/e3_alignment_core_v1.py",
+  "vendored_odd_operator": "vendor/d1_odd_operator_v1.py",
+  "vendored_runtime": "vendor/iicp",
+  "model_registry_template": "vendor/model_registry.json",
+  "result_verifier": "scripts/verify_xsc96_result_v1_2f.py",
+  "accounting": {
+    "formation_and_instrument_forwards": 4528,
+    "confirmation_forwards": 17664,
+    "total_physical_forwards": 22192,
+    "confirmation_rows": 2304,
+    "logical_arm_cells": 9216,
+    "directed_paths": 12
+  },
+  "public_inputs": [
+    "pinned XStoryCloze mirror TSV files reconstructed by reproduction/prepare_inputs.py",
+    "96-row donor assignment released at data/matching/donor_assignment_id_only.jsonl",
+    "five checkpoint snapshots at the exact public revisions in reproduction/public_model_registry.json",
+    "CUDA environment matching environment_lock.json"
+  ],
+  "executed_prompt_audit": "../data/tokenization/stage2_tokenizer_audit_public.jsonl"
+}

@@ -1,0 +1,233 @@
+{
+  "arms": {
+    "semantic_hard": {
+      "component_cluster": {
+        "accuracy_effect": {
+          "cluster_count": 18,
+          "cluster_target_counts": [
+            25,
+            6,
+            3,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2
+          ],
+          "component_bootstrap": {
+            "bootstrap_standard_error": 0.01659053390512213,
+            "method": "resample_disconnected_story_components_with_replacement_target_weighted_mean",
+            "percentile_ci95": [
+              0.05826558265582655,
+              0.1259259259259259
+            ],
+            "replicates": 200000,
+            "seed": 2026091701
+          },
+          "cr1_cluster_standard_error": 0.014319751002073297,
+          "cr1_t_ci95": [
+            0.056159494042909014,
+            0.11658356151264654
+          ],
+          "largest_cluster_target_share": 0.390625,
+          "observed_mean": 0.08637152777777778,
+          "t_critical_0.975": 2.109815577833336,
+          "t_degrees_of_freedom": 17
+        },
+        "margin_effect": {
+          "cluster_count": 18,
+          "cluster_target_counts": [
+            25,
+            6,
+            3,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2
+          ],
+          "component_bootstrap": {
+            "bootstrap_standard_error": 0.2832877281565213,
+            "method": "resample_disconnected_story_components_with_replacement_target_weighted_mean",
+            "percentile_ci95": [
+              1.4052122201492536,
+              2.569170321637427
+            ],
+            "replicates": 200000,
+            "seed": 2026091701
+          },
+          "cr1_cluster_standard_error": 0.24474900003795688,
+          "cr1_t_ci95": [
+            1.3963309102552313,
+            2.4290814161336574
+          ],
+          "largest_cluster_target_share": 0.390625,
+          "observed_mean": 1.9127061631944444,
+          "t_critical_0.975": 2.109815577833336,
+          "t_degrees_of_freedom": 17
+        }
+      },
+      "descriptives": {
+        "accuracy_effect_mean": 0.08637152777777779,
+        "current_accuracy": 0.9353298611111112,
+        "donor_accuracy": 0.8489583333333333,
+        "margin_effect_mean": 1.9127061631944444,
+        "target_story_count": 64
+      },
+      "graph": {
+        "component_count": 18,
+        "component_story_sizes": [
+          25,
+          6,
+          3,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ],
+        "edges": 53,
+        "story_nodes": 64
+      },
+      "node_jackknife": {
+        "accuracy_effect": {
+          "ci95": [
+            0.03714607430710578,
+            0.1355969812484498
+          ],
+          "deletion_mean_range": [
+            0.07974910394265232,
+            0.09198542805100182
+          ],
+          "method": "delete_one_story_node_from_target_and_donor_roles_network_jackknife",
+          "node_count": 64,
+          "observed_mean": 0.08637152777777779,
+          "retained_target_count_range": [
+            61,
+            62
+          ],
+          "standard_error": 0.024633165580765993,
+          "t_critical_0.975": 1.9983405425207756,
+          "t_degrees_of_freedom": 63
+        },
+        "margin_effect": {
+          "ci95": [
+            1.0482705370400855,
+            2.7771417893488035
+          ],
+          "deletion_mean_range": [
+            1.8229166666666665,
+            2.0398451730418943
+          ],
+          "method": "delete_one_story_node_from_target_and_donor_roles_network_jackknife",
+          "node_count": 64,
+          "observed_mean": 1.9127061631944444,
+          "retained_target_count_range": [
+            61,
+            62
+          ],
+          "standard_error": 0.4325767344258201,
+          "t_critical_0.975": 1.9983405425207756,
+          "t_degrees_of_freedom": 63
+        }
+      }
+    },
+    "shuffled": {
+      "component_cluster": {
+        "reason": "all_story_nodes_form_one_connected_component",
+        "status": "NOT_ESTIMABLE"
+      },
+      "descriptives": {
+        "accuracy_effect_mean": 0.06076388888888888,
+        "current_accuracy": 0.9353298611111112,
+        "donor_accuracy": 0.8745659722222222,
+        "margin_effect_mean": 1.5262044270833335,
+        "target_story_count": 64
+      },
+      "graph": {
+        "component_count": 1,
+        "component_story_sizes": [
+          64
+        ],
+        "edges": 126,
+        "story_nodes": 64
+      },
+      "node_jackknife": {
+        "accuracy_effect": {
+          "ci95": [
+            0.03063304398592882,
+            0.09089473379184894
+          ],
+          "deletion_mean_range": [
+            0.05601092896174863,
+            0.06375227686703096
+          ],
+          "method": "delete_one_story_node_from_target_and_donor_roles_network_jackknife",
+          "node_count": 64,
+          "observed_mean": 0.06076388888888888,
+          "retained_target_count_range": [
+            61,
+            61
+          ],
+          "standard_error": 0.01507793304586213,
+          "t_critical_0.975": 1.9983405425207756,
+          "t_degrees_of_freedom": 63
+        },
+        "margin_effect": {
+          "ci95": [
+            0.9332333552088835,
+            2.1191754989577833
+          ],
+          "deletion_mean_range": [
+            1.3920765027322404,
+            1.6053620218579234
+          ],
+          "method": "delete_one_story_node_from_target_and_donor_roles_network_jackknife",
+          "node_count": 64,
+          "observed_mean": 1.5262044270833335,
+          "retained_target_count_range": [
+            61,
+            61
+          ],
+          "standard_error": 0.29673174279217485,
+          "t_critical_0.975": 1.9983405425207756,
+          "t_degrees_of_freedom": 63
+        }
+      }
+    }
+  },
+  "coverage_boundary": "conditional_on_released_rows_and_frozen_assignment; no donor rematching",
+  "estimand": "frozen_assignment_target_story_mean_current_minus_donor",
+  "schema": "arr4041_moral_shared_story_dependence_v1",
+  "status": "POST_SUBMISSION_REQUESTED_SENSITIVITY"
+}

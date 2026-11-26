@@ -1,0 +1,38 @@
+{
+  "schema": "iicp_xsc96_receiver_visible_blind_review_adjudication_v1",
+  "created_utc": "2026-08-02T17:32:00Z",
+  "status": "COMPLETE_PREOUTCOME_DESCRIPTIVE_ONLY",
+  "reviewer": "campaign coordinator",
+  "input": {
+    "path": "data/construct_audit/fixed_16_blind_review_ids_and_ratings.jsonl",
+    "sha256": "1bbd229f7d76aaacb4815a1ac9dfbda5caf7b225392b8823db44ca3ed3ba9d1c",
+    "selection": "fixed by Role A before receiver outcome"
+  },
+  "blindness": {
+    "receiver_model_outcomes_seen": false,
+    "assignment_changed_after_review": false,
+    "threshold_changed_after_review": false,
+    "review_fields": "receiver-visible context and candidate endings only; official answer position was present but no receiver score or prediction was available"
+  },
+  "rubric": {
+    "strong": "shared event or causal structure beyond merely sharing the correct answer polarity",
+    "moderate": "some shared event, outcome, or affective structure but not close paraphrase",
+    "weak": "mostly answer-polarity or broad-topic similarity"
+  },
+  "ratings_in_fixed_csv_order": [
+    "strong", "moderate", "weak", "moderate",
+    "weak", "moderate", "strong", "weak",
+    "strong", "moderate", "moderate", "moderate",
+    "strong", "strong", "strong", "strong"
+  ],
+  "summary": {
+    "n": 16,
+    "strong": 7,
+    "moderate": 6,
+    "weak": 3,
+    "strong_or_moderate": 13,
+    "strong_or_moderate_rate": 0.8125
+  },
+  "adjudication": "The fixed review supports a meaningfully related but heterogeneous receiver-visible donor construct. It does not justify calling every donor a same-scenario counterfactual or near paraphrase. The assignment is retained unchanged and the primary inference remains conditional on the frozen donor bank/assignment.",
+  "scientific_gate_effect": "none; descriptive construct audit only"
+}

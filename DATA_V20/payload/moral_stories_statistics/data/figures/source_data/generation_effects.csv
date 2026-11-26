@@ -1,0 +1,7 @@
+study,cohort,schedule,contrast,mean,ci_low,ci_high,n,quality_gate
+Persistence study,HET-3,First 4 tokens,Change in own-random accuracy vs boundary,0.0286458333,0.0080376556,0.0492540111,128,pass
+Persistence study,HET-3,Every token,Change in own-random accuracy vs boundary,0.0507812500,0.0239404450,0.0776220550,128,base-NLL fail
+Persistence study,Qwen-family,First 4 tokens,Change in own-random accuracy vs boundary,0.0436197917,0.0187505588,0.0684890245,128,pass
+Persistence study,Qwen-family,Every token,Change in own-random accuracy vs boundary,0.0605468750,0.0260416667,0.0950520833,128,base-NLL fail
+Semantic-hard bridge,HET-3,First 4 tokens,Own-hard free-generation accuracy,0.0059523810,-0.0208333333,0.0327380952,28,exploratory
+Semantic-hard bridge,Qwen-family,First 4 tokens,Own-hard free-generation accuracy,-0.0297619048,-0.0818634252,0.0223396157,28,exploratory

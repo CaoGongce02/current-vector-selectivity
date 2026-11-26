@@ -1,0 +1,470 @@
+{
+  "files": [
+    {
+      "bytes": 1263,
+      "path": "LICENSE",
+      "sha256": "6a37e7e7972ac93616f6a939a0a4efcb200a5bdd78ade573afc572cb3159e0dd"
+    },
+    {
+      "bytes": 1770,
+      "path": "README.md",
+      "sha256": "457e27aa9ecacf4b05b17717fd53c13c842fdc9218e7bd6ad6a1b5803bee6392"
+    },
+    {
+      "bytes": 52501,
+      "path": "SPLIT_CONTRACT.json",
+      "sha256": "2e255694e95462bd2823c999e5bd4a48fb59411f8a28b6b3ff4fcebca3722c9e"
+    },
+    {
+      "bytes": 1006,
+      "path": "THIRD_PARTY_NOTICES.md",
+      "sha256": "bf252d419051e18ba5dd333bcf0cd7576d9f53fdab838abbfc3eb0802dd25a34"
+    },
+    {
+      "bytes": 1263,
+      "path": "payload/LICENSE",
+      "sha256": "6a37e7e7972ac93616f6a939a0a4efcb200a5bdd78ade573afc572cb3159e0dd"
+    },
+    {
+      "bytes": 2736,
+      "path": "payload/README.md",
+      "sha256": "b4d63a80a4f9f10013b17ea55ff66f3572a6eaace64d85d3e6a8859b03f2a7c3"
+    },
+    {
+      "bytes": 1006,
+      "path": "payload/THIRD_PARTY_NOTICES.md",
+      "sha256": "bf252d419051e18ba5dd333bcf0cd7576d9f53fdab838abbfc3eb0802dd25a34"
+    },
+    {
+      "bytes": 5413,
+      "path": "payload/camera_ready_supplement/README.md",
+      "sha256": "883cbe54c60c81fb40247c393701ca0b8d4029dd956ce56fc62b7220e941ef05"
+    },
+    {
+      "bytes": 7921,
+      "path": "payload/camera_ready_supplement/analyze_rank_alpha.py",
+      "sha256": "7ca056fff8d41e974bf9cc95bab1cb135d61f29a8e8265e8905271875b39bd1b"
+    },
+    {
+      "bytes": 15274,
+      "path": "payload/camera_ready_supplement/analyze_xstory_shuffled.py",
+      "sha256": "3d8370f294dc5a23654abafd3b3d2e1b5d531afa291d09171233cc8f53e7c971"
+    },
+    {
+      "bytes": 14103,
+      "path": "payload/camera_ready_supplement/moral_dependency_aware.py",
+      "sha256": "5a876f31c4e008efed51c36b97254192e972fc7b5c78668e230ec4ef9f8c525a"
+    },
+    {
+      "bytes": 20423,
+      "path": "payload/camera_ready_supplement/rank_alpha_runner.py",
+      "sha256": "381decdae00cfb3bf4a721cef01e9c75f91219bb3c428fa2d5f000e2f8dae2bc"
+    },
+    {
+      "bytes": 2215,
+      "path": "payload/camera_ready_supplement/rebuild_shuffled_assignment.py",
+      "sha256": "7f928d55930d84b32696d1d5105b1db0cdfb8fbfef717a3f08d9476ba995c0ef"
+    },
+    {
+      "bytes": 272,
+      "path": "payload/camera_ready_supplement/requirements-inference.txt",
+      "sha256": "c7d2bdf0de1579ec622ac345076c17f277663a2cd1a4cfd0c1eb47b1899a537b"
+    },
+    {
+      "bytes": 978,
+      "path": "payload/camera_ready_supplement/run_xstory_runtime.py",
+      "sha256": "dc3bc62d68e684fb39bd96c522fc913d679743877fe56f913fe03042a9100212"
+    },
+    {
+      "bytes": 3299,
+      "path": "payload/camera_ready_supplement/runtime_compat.py",
+      "sha256": "28e8c7a2364423c1e3015ae2f05fdcfef38b9a20217afc2213253292870cf5c4"
+    },
+    {
+      "bytes": 3256,
+      "path": "payload/camera_ready_supplement/test_rank_alpha.py",
+      "sha256": "0d13c0aa754c43216e3c0db83882f5b043dacd5d58cc91c3b2521b79a16d2055"
+    },
+    {
+      "bytes": 10816,
+      "path": "payload/camera_ready_supplement/verify_rank_alpha_outputs.py",
+      "sha256": "0c48b81420e5796abe1f771bbc4da3d081b60ecc513765b17643b35686661716"
+    },
+    {
+      "bytes": 4197,
+      "path": "payload/camera_ready_supplement/verify_supplement.py",
+      "sha256": "c81c8f65c422057a313577782a5a554125294d5f553a5ad92276f6f4991ec428"
+    },
+    {
+      "bytes": 1205,
+      "path": "payload/moral_stories_statistics/README.md",
+      "sha256": "3b1a3084988318b40fd08741fbaf9205fc9177274e16fd913083dc4fead43d28"
+    },
+    {
+      "bytes": 13,
+      "path": "payload/moral_stories_statistics/requirements.txt",
+      "sha256": "7bd6b8946940b79948c548c8048e545684b91c8edc9444d8dfc0c8f76a97c0a7"
+    },
+    {
+      "bytes": 6884,
+      "path": "payload/moral_stories_statistics/run_all.py",
+      "sha256": "81ef71e1b6e1c8c8e8f722831f297f518201ed5c2b3cd048dd6c845010d63ae0"
+    },
+    {
+      "bytes": 1635,
+      "path": "payload/moral_stories_statistics/software/configs/statistics.json",
+      "sha256": "622246c16f5506c625567b9139b98c938c7c2cb843170533864918dafb3d244f"
+    },
+    {
+      "bytes": 318,
+      "path": "payload/moral_stories_statistics/software/environment/offline_requirements.txt",
+      "sha256": "2cb50a7ed6d374b8285d4ca4b252d75d3081469a028638c5ad0693f1babf2f2e"
+    },
+    {
+      "bytes": 7479,
+      "path": "payload/moral_stories_statistics/software/src/canonical_statistics.py",
+      "sha256": "c133a986bad7c22410680456840ec732ac2cf65fe0b9cdf696122fd4858677f0"
+    },
+    {
+      "bytes": 18855,
+      "path": "payload/moral_stories_statistics/software/src/derive_v1_secondary.py",
+      "sha256": "422c5f85036a87987d95e18796549f842ecc3e2e62a047fec62c86dd5b00688e"
+    },
+    {
+      "bytes": 6636,
+      "path": "payload/moral_stories_statistics/software/src/donor_overlap_sensitivity_v7.py",
+      "sha256": "dd11c023f6bce62efa4c07d544cd928ab17f5e5df48dad81515baf8984a0336c"
+    },
+    {
+      "bytes": 7172,
+      "path": "payload/verify_release.py",
+      "sha256": "057eb49b82e0c4ba89a66b4af763b9df3edcf593f94be458b4dc57624819d553"
+    },
+    {
+      "bytes": 2212,
+      "path": "payload/xstorycloze_end_to_end/README.md",
+      "sha256": "d56a9b967abee261ca9dc7300a4aae4e2449d78cbe72a5223671e8cae34bad5c"
+    },
+    {
+      "bytes": 383,
+      "path": "payload/xstorycloze_end_to_end/THIRD_PARTY_NOTICES.md",
+      "sha256": "0b0c05ec1ca992807710a66506dd85a86110a2409e9999f084a46176403ce60a"
+    },
+    {
+      "bytes": 5169,
+      "path": "payload/xstorycloze_end_to_end/contracts/algorithm_interface_decision_public.json",
+      "sha256": "c0011f2fb74a8c3bd830d7478f90f199d09dab925ac08dec7f65246b6e9c14d7"
+    },
+    {
+      "bytes": 15111,
+      "path": "payload/xstorycloze_end_to_end/contracts/final_scientific_contract_sanitized.json",
+      "sha256": "69d151fdc644e1c1c58640043f4e8d2c5f975e3b3fd2a808fc027203f4415241"
+    },
+    {
+      "bytes": 12821,
+      "path": "payload/xstorycloze_end_to_end/contracts/gate_power_simulation_public_v7.json",
+      "sha256": "5070e9adedfc84d1da638a0be208fc617e8ac43c66b03aee36e763e8291986d4"
+    },
+    {
+      "bytes": 2363,
+      "path": "payload/xstorycloze_end_to_end/contracts/numeric_gate_freeze_v1.json",
+      "sha256": "1f193ef8fac51a25e8068740d31680efde2f26413b7f8115763f75ad4dbdff59"
+    },
+    {
+      "bytes": 1354,
+      "path": "payload/xstorycloze_end_to_end/contracts/prompt_tokenization_gate_freeze_v1.json",
+      "sha256": "daa901431730499310989efce4ac7582a4781a07e1825317530fd3a035a0bb07"
+    },
+    {
+      "bytes": 789,
+      "path": "payload/xstorycloze_end_to_end/environment_lock.json",
+      "sha256": "554fd80a904e451e2fe6c7e52c716e70a6c093e14c47cc59132bfa5a85099ba2"
+    },
+    {
+      "bytes": 1231,
+      "path": "payload/xstorycloze_end_to_end/execution/PUBLIC_EXECUTION_MANIFEST.json",
+      "sha256": "9073876b225105c6cca0bbb359a106396a974d97e5894ec399ea58f2981f18df"
+    },
+    {
+      "bytes": 1001,
+      "path": "payload/xstorycloze_end_to_end/execution/public_payload_binding_v7.json",
+      "sha256": "c59aa9f07547af130c011959d1eec46325a45c5c9b7c06bdd9949e6b5d55cd54"
+    },
+    {
+      "bytes": 2052,
+      "path": "payload/xstorycloze_end_to_end/execution/release_execution_config_v7.json",
+      "sha256": "7bd4fd2f94f23cff27768b2bb372e0611e87c52e42781dd8685f0613ef797194"
+    },
+    {
+      "bytes": 2050,
+      "path": "payload/xstorycloze_end_to_end/execution/scripts/run_reproduction.py",
+      "sha256": "9c1031d4e43854009a2dbf619731b429d107dee182369143308662c45460387c"
+    },
+    {
+      "bytes": 4971,
+      "path": "payload/xstorycloze_end_to_end/execution/scripts/verify_xsc96_result_v1_2f.py",
+      "sha256": "49baadd74d22c3916809e285980c097b12b1362907d01d3c5ebffc657db5e264"
+    },
+    {
+      "bytes": 2288,
+      "path": "payload/xstorycloze_end_to_end/execution/src/runtime_tokenizer_audit_v1_2.py",
+      "sha256": "2f28b74d932c7f08328b8e33c5774a45eadb253c5dee9fade16f7a1af6cdb657"
+    },
+    {
+      "bytes": 3081,
+      "path": "payload/xstorycloze_end_to_end/execution/src/xsc96_alignment_adapter_v1_2.py",
+      "sha256": "294a8b4baf8bf0625a5bd9cc1c7b094c2f32c56550cfbcb210b5fb2ff6a424b7"
+    },
+    {
+      "bytes": 25001,
+      "path": "payload/xstorycloze_end_to_end/execution/src/xsc96_execution_controller_v1_2f.py",
+      "sha256": "111c76c36337054d83d33770822a5a39c24f09b70c93e9e4c637ab5b6b3a6210"
+    },
+    {
+      "bytes": 1598,
+      "path": "payload/xstorycloze_end_to_end/execution/src/xsc96_execution_controller_v1_2g.py",
+      "sha256": "9dfe67f428f8efce5fa7c93637afa3e92dfc006548e5159baa7568922f7e12da"
+    },
+    {
+      "bytes": 1637,
+      "path": "payload/xstorycloze_end_to_end/execution/src/xsc96_lease_gate_v1_2h.py",
+      "sha256": "6c9c21d07fb0099db3c813dd6eada3c2726de6e32d5ae9cb8a82ee5a16450419"
+    },
+    {
+      "bytes": 4322,
+      "path": "payload/xstorycloze_end_to_end/execution/src/xsc96_renderer_scorer_v1_2.py",
+      "sha256": "be59cd56b00800733ba22dc1b5b6682a5ac29d5ce64c27d94715bc923f3a7965"
+    },
+    {
+      "bytes": 2214,
+      "path": "payload/xstorycloze_end_to_end/execution/vendor/d1_odd_operator_v1.py",
+      "sha256": "d807e8f6e3cf25f51d83c12f33d41ffa545d5e75d687defafcb051380b0684ab"
+    },
+    {
+      "bytes": 20194,
+      "path": "payload/xstorycloze_end_to_end/execution/vendor/e3_alignment_core_v1.py",
+      "sha256": "56d2cd9ac5b96c3b5133aec8440fbec7f6f061e826c375d3b67cb55cd21b2a8c"
+    },
+    {
+      "bytes": 70,
+      "path": "payload/xstorycloze_end_to_end/execution/vendor/iicp/__init__.py",
+      "sha256": "69c039c661069d72277193e92cbd6399b8cd81f503900b2e516672c2c8838218"
+    },
+    {
+      "bytes": 25811,
+      "path": "payload/xstorycloze_end_to_end/execution/vendor/iicp/anchor_free_board.py",
+      "sha256": "6bc1e1d1f1056365eee9898dc23b9254f8f26e1103a6e17a983c3ecf92db9f8c"
+    },
+    {
+      "bytes": 4644,
+      "path": "payload/xstorycloze_end_to_end/execution/vendor/iicp/anchor_free_causal.py",
+      "sha256": "0bd48397cc20c30f3e04d018276b7d1563d1a9e21d2e18ad3f985c18249aabf7"
+    },
+    {
+      "bytes": 21724,
+      "path": "payload/xstorycloze_end_to_end/execution/vendor/iicp/anchor_free_depth_delta.py",
+      "sha256": "28dfd975826c33243de91b12b890d3fbd4cdc9be32e5b1df74dbc39dee4577d8"
+    },
+    {
+      "bytes": 8721,
+      "path": "payload/xstorycloze_end_to_end/execution/vendor/iicp/causal_bottleneck_localization.py",
+      "sha256": "21a6454dc17ffeb27df088210cc64b33aa3f81161c9614ab2abb94180761c560"
+    },
+    {
+      "bytes": 23706,
+      "path": "payload/xstorycloze_end_to_end/execution/vendor/iicp/counterfactual_delta_transfer.py",
+      "sha256": "4892ea4ea0c9c53c69a209325e6104c05f292cd3bd3a14c1bddc2d8ad722f0ed"
+    },
+    {
+      "bytes": 10506,
+      "path": "payload/xstorycloze_end_to_end/execution/vendor/iicp/ethics_h2_engineering.py",
+      "sha256": "5d0d63e607d86c7c22735e0e2e2f35b75b520aa9d7a1800067d6f7cdc833a462"
+    },
+    {
+      "bytes": 5745,
+      "path": "payload/xstorycloze_end_to_end/execution/vendor/iicp/hf_adapter.py",
+      "sha256": "38da5a8b8bf16f92966884fc5619c870651069ddbb86033bf4544f3bfdd81a7e"
+    },
+    {
+      "bytes": 12105,
+      "path": "payload/xstorycloze_end_to_end/execution/vendor/iicp/late_to_early_residual_replay.py",
+      "sha256": "a373b1534ef85bf00df26b4c6eff2de984a3d7e8e6f8c7f38e41e7e4d8b0f688"
+    },
+    {
+      "bytes": 42088,
+      "path": "payload/xstorycloze_end_to_end/execution/vendor/iicp/latent_channel.py",
+      "sha256": "8c1a16092c35eefa2ebe36066d44c0eafe0549f4942558d8196d7ab4f1889d15"
+    },
+    {
+      "bytes": 10148,
+      "path": "payload/xstorycloze_end_to_end/execution/vendor/iicp/matched_communication.py",
+      "sha256": "850f768661082c96cef08b22d29f583d9487c858f69120816c8495d52661b261"
+    },
+    {
+      "bytes": 4389,
+      "path": "payload/xstorycloze_end_to_end/execution/vendor/iicp/model_interface.py",
+      "sha256": "dcf7b312618cd8fa6d697b182b13c697f7e34d71ebb8820bb0de90348fcb1f1f"
+    },
+    {
+      "bytes": 20036,
+      "path": "payload/xstorycloze_end_to_end/execution/vendor/iicp/multiview_invariant_delta_transfer.py",
+      "sha256": "b96f710606a43785e0c75c503bd6f9d33c24ec58f55c387f54d800f246a0ad02"
+    },
+    {
+      "bytes": 10786,
+      "path": "payload/xstorycloze_end_to_end/execution/vendor/iicp/paper_strengthening.py",
+      "sha256": "e49ba7376770b6971e763edd9043f3ffbd8d9dbf578ced2ab98674599e93e8e9"
+    },
+    {
+      "bytes": 18481,
+      "path": "payload/xstorycloze_end_to_end/execution/vendor/iicp/paper_strengthening_execution.py",
+      "sha256": "28b6f30c0e290eacd13420ab3b4994a7aa3f0e9ff10328c795ab9c29eef9fead"
+    },
+    {
+      "bytes": 19547,
+      "path": "payload/xstorycloze_end_to_end/execution/vendor/iicp/preflight.py",
+      "sha256": "062d690ce3be1313de6acc3e4e400c1f2e58690422eadafe016d4081aea403ab"
+    },
+    {
+      "bytes": 2701,
+      "path": "payload/xstorycloze_end_to_end/execution/vendor/model_registry.json",
+      "sha256": "d60372b0d7f515fc3ac20567faaee5800cd573b35ee771b8fdd65b4b95ec91e3"
+    },
+    {
+      "bytes": 243,
+      "path": "payload/xstorycloze_end_to_end/reproduction/Dockerfile.audit",
+      "sha256": "910d427741bb85aed394426dcafc701f84a7a86f97480537e54f4562d2ff8438"
+    },
+    {
+      "bytes": 6346,
+      "path": "payload/xstorycloze_end_to_end/reproduction/order_and_flips_analysis.py",
+      "sha256": "372b6330367363bae15cc7a5dda4ea4b19a1590aa4beda0656490072a8d65928"
+    },
+    {
+      "bytes": 8326,
+      "path": "payload/xstorycloze_end_to_end/reproduction/prepare_inputs.py",
+      "sha256": "06df54bfd97cca40ff6908290de54b8060e19307c3386632c0ff595a955d58c9"
+    },
+    {
+      "bytes": 5886,
+      "path": "payload/xstorycloze_end_to_end/reproduction/rebuild_matching.py",
+      "sha256": "6abd270a32068134721e7b8f3894778f7c10eac880e155fd40fa82433fbab5bd"
+    },
+    {
+      "bytes": 6494,
+      "path": "payload/xstorycloze_end_to_end/reproduction/receiver_stratified_analysis_v7.py",
+      "sha256": "4b0ee40d48a59e30d47b33a6dc4b0317779b3818feae1b65cb0cd4aaa6c6650f"
+    },
+    {
+      "bytes": 16692,
+      "path": "payload/xstorycloze_end_to_end/reproduction/recompute_paper_results.py",
+      "sha256": "f1cc5396272bf179f0558b1b92497c97e61e28748000a0c69449ddeb525e0afc"
+    },
+    {
+      "bytes": 97,
+      "path": "payload/xstorycloze_end_to_end/reproduction/requirements-audit.txt",
+      "sha256": "5d9ba7c002a24015d10407560686ba840f3107d32ed0b8f1f2c853f2ebfdbf6c"
+    },
+    {
+      "bytes": 110,
+      "path": "payload/xstorycloze_end_to_end/reproduction/requirements-inference.txt",
+      "sha256": "a63f98a4358db313db8313951ed934881d6457561fa3264a602f25c712a2d0b8"
+    },
+    {
+      "bytes": 74,
+      "path": "payload/xstorycloze_end_to_end/reproduction/requirements-matching.txt",
+      "sha256": "08e884156bc2ea2faf89fc99eb0e799a8807149ec6768bc2d6c219defe8d10db"
+    },
+    {
+      "bytes": 6804,
+      "path": "payload/xstorycloze_end_to_end/reproduction/role_matcher_core.py",
+      "sha256": "42af3565240dd58cf259ed23244e13f5d29738a653fdcf23391e3e9f8354cfe4"
+    },
+    {
+      "bytes": 1934,
+      "path": "payload/xstorycloze_end_to_end/reproduction/sanitize_gate_simulation_v7.py",
+      "sha256": "2008790681fc769fffc44ab235a6773f48da23fdbdc5da1d53af1a8f03b20a76"
+    },
+    {
+      "bytes": 1212,
+      "path": "payload/xstorycloze_end_to_end/smoke/run_smoke.py",
+      "sha256": "ff6988967fc854d820da81f922ee3d48b915e63f70d15d903e3d595ef60bdcca"
+    },
+    {
+      "bytes": 994,
+      "path": "payload/xstorycloze_end_to_end/statistics/schemas/model_row_schema_v1.json",
+      "sha256": "7518df5e5ae8aada5080dee670f6fb9188b0582be01b08371e6b5bb865689fc1"
+    },
+    {
+      "bytes": 862,
+      "path": "payload/xstorycloze_end_to_end/statistics/schemas/outcome_handoff_release_schema_v1.json",
+      "sha256": "07c0ac470195634c72694f26efda49b92fccc8e1e0045dfabd2f72d2c5383245"
+    },
+    {
+      "bytes": 394,
+      "path": "payload/xstorycloze_end_to_end/statistics/schemas/role_c_v1_3_release_addendum.json",
+      "sha256": "ff809ab84fcedd6c2b98de9b2ab115fd462fb201c4b70bae96d55bdf0b7509f1"
+    },
+    {
+      "bytes": 3228,
+      "path": "payload/xstorycloze_end_to_end/statistics/scripts/export_writer_artifacts_v1.py",
+      "sha256": "f5a21f535815c1c08b95650d36ce0aaf9e28d4d0d49e7ab03ef9232f78f62686"
+    },
+    {
+      "bytes": 2250,
+      "path": "payload/xstorycloze_end_to_end/statistics/scripts/matcher_quality_join_v1.py",
+      "sha256": "84edb8f0e85ec1453597051ab3771ef9cc461c7d3c9ac1337a666e2a1a67abd5"
+    },
+    {
+      "bytes": 11855,
+      "path": "payload/xstorycloze_end_to_end/statistics/scripts/verify_artifact_v1.py",
+      "sha256": "42765b73011e5357b5576c1b395f068502bff667d01f65cc2706d9d53540df1b"
+    },
+    {
+      "bytes": 868,
+      "path": "payload/xstorycloze_end_to_end/statistics/scripts/verify_artifact_v1_3.py",
+      "sha256": "dd4d165a38e4dcfc2280c9975059e1052a51b94ab0079796288364eab0e72223"
+    },
+    {
+      "bytes": 28942,
+      "path": "payload/xstorycloze_end_to_end/statistics/scripts/xsc96_analysis_v1.py",
+      "sha256": "fe113c4b0d83df3d244001c528a15f0c8046a64342c777a39475c619a3ecfe47"
+    },
+    {
+      "bytes": 2749,
+      "path": "payload/xstorycloze_end_to_end/statistics/scripts/xsc96_analysis_v1_3.py",
+      "sha256": "05d2e1696373fd0870de3b86839f1da3443d724aa28350ec81813a2222cec0ef"
+    },
+    {
+      "bytes": 9688,
+      "path": "payload/xstorycloze_end_to_end/statistics/tests/test_xsc96_preoutcome.py",
+      "sha256": "9edf71efaeeb37350b683a856aa44b73ebdabbee2be9553f491582ee2bb92f99"
+    },
+    {
+      "bytes": 1846,
+      "path": "payload/xstorycloze_end_to_end/statistics/tests/test_xsc96_preoutcome_v1_3.py",
+      "sha256": "689f9a0639e525f189a01e9741b37ce78ab6246b2f3f71345e6b0d1df636cec3"
+    },
+    {
+      "bytes": 1201,
+      "path": "payload/xstorycloze_end_to_end/verify/build_manifest.py",
+      "sha256": "8c8d65bd0df4bb5d081d3073e82f60979802095431872fa9c9824f434dbd7c35"
+    },
+    {
+      "bytes": 2838,
+      "path": "payload/xstorycloze_end_to_end/verify/verify_artifact_release.py",
+      "sha256": "c27a7c9174ac7108040dd48462b9e4798ec1d79c162a2190d672b3e9c814dc63"
+    },
+    {
+      "bytes": 10653,
+      "path": "payload/xstorycloze_end_to_end/verify/verify_reproduction_chain.py",
+      "sha256": "35a644765db7f7cf4b4d90d8db08d053050d5e396219732b75dcaf8b8c246725"
+    },
+    {
+      "bytes": 3799,
+      "path": "verify_with_data.py",
+      "sha256": "da2c14b72caec984d3e9669d200ce6c88a8f6d8a655994552acd0937019a77bb"
+    }
+  ],
+  "schema": "camera_ready_archive_members_v1"
+}

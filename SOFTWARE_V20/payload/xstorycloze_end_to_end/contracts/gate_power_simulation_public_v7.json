@@ -1,0 +1,348 @@
+{
+  "privacy_note": "Local paths, task/thread identifiers, private infrastructure identifiers, and historical-project pointers were removed; all planning assumptions, draws, seeds, critical values, scenarios, and registered threshold-neighborhood fields are preserved.",
+  "proposal_rationale": [
+    "The 0.10 margin is an outcome-blind practical floor rather than a claim about nature.",
+    "It is reported together with the 0.05/0.10/0.15 neighborhood and simultaneous interval evidence.",
+    "Earlier task-margin magnitudes informed scale only; no earlier endpoint was copied as the XStoryCloze threshold.",
+    "The two system contrasts and their paired interaction were retained as one family rather than pooled."
+  ],
+  "proposed_numeric_gate": {
+    "cohort_inconclusive": "all remaining cases; a positive CI with point estimate below 0.10 is explicitly subthreshold, not success",
+    "cohort_negative": "simultaneous CI upper bound <= 0",
+    "cohort_positive": "simultaneous CI lower bound > 0 AND point estimate >= 0.10 gold-candidate-margin units",
+    "decision_rule": "Report continuous estimates and all neighborhood statuses. The gate is a prospective author constraint, not a claim about nature.",
+    "interaction_heterogeneous": "absolute point interaction >= 0.10 AND its simultaneous CI excludes 0; sign declares HET-greater or Qwen-greater",
+    "neighborhood": [
+      0.05,
+      0.1,
+      0.15
+    ],
+    "status": "PROPOSAL_ONLY_COORDINATOR_MUST_FREEZE_OR_REPLACE_BEFORE_OUTCOME_ACCESS"
+  },
+  "schema": "xsc96_gate_power_simulation_public_v7",
+  "simulation": {
+    "assumptions": [
+      "stories are independent cluster units after all directions/swaps/readout repetitions are aggregated within story",
+      "planning effects are normal approximations, not empirical XStoryCloze estimates",
+      "correlation and story-SD grid are sensitivity axes rather than fitted values",
+      "this simulation cannot establish a task effect or validate the final assignment"
+    ],
+    "critical_draws": 100000,
+    "critical_values": {
+      "0.0": 2.3189913189950695,
+      "0.5": 2.3358881934484486,
+      "0.8": 2.3291541937038205
+    },
+    "family": [
+      "HET_current_minus_donor",
+      "Qwen_current_minus_donor",
+      "HET_minus_Qwen"
+    ],
+    "n_stories": 96,
+    "power_draws_per_scenario": 50000,
+    "scenarios": [
+      {
+        "both_positive": 0.24994,
+        "het_positive": 0.4959,
+        "interaction_detected": 0.00578,
+        "qwen_positive": 0.50252,
+        "shared_family_critical": 2.3189913189950695,
+        "story_sd_assumption": 0.25,
+        "true_HET_effect": 0.1,
+        "true_Qwen_effect": 0.1,
+        "within_story_cohort_correlation": 0.0
+      },
+      {
+        "both_positive": 0.33062,
+        "het_positive": 0.50046,
+        "interaction_detected": 4e-05,
+        "qwen_positive": 0.49952,
+        "shared_family_critical": 2.3358881934484486,
+        "story_sd_assumption": 0.25,
+        "true_HET_effect": 0.1,
+        "true_Qwen_effect": 0.1,
+        "within_story_cohort_correlation": 0.5
+      },
+      {
+        "both_positive": 0.3938,
+        "het_positive": 0.49664,
+        "interaction_detected": 0.0,
+        "qwen_positive": 0.49614,
+        "shared_family_critical": 2.3291541937038205,
+        "story_sd_assumption": 0.25,
+        "true_HET_effect": 0.1,
+        "true_Qwen_effect": 0.1,
+        "within_story_cohort_correlation": 0.8
+      },
+      {
+        "both_positive": 0.95046,
+        "het_positive": 0.9754,
+        "interaction_detected": 0.00524,
+        "qwen_positive": 0.97462,
+        "shared_family_critical": 2.3189913189950695,
+        "story_sd_assumption": 0.25,
+        "true_HET_effect": 0.15,
+        "true_Qwen_effect": 0.15,
+        "within_story_cohort_correlation": 0.0
+      },
+      {
+        "both_positive": 0.95578,
+        "het_positive": 0.97544,
+        "interaction_detected": 0.0001,
+        "qwen_positive": 0.97564,
+        "shared_family_critical": 2.3358881934484486,
+        "story_sd_assumption": 0.25,
+        "true_HET_effect": 0.15,
+        "true_Qwen_effect": 0.15,
+        "within_story_cohort_correlation": 0.5
+      },
+      {
+        "both_positive": 0.96142,
+        "het_positive": 0.97528,
+        "interaction_detected": 0.0,
+        "qwen_positive": 0.97514,
+        "shared_family_critical": 2.3291541937038205,
+        "story_sd_assumption": 0.25,
+        "true_HET_effect": 0.15,
+        "true_Qwen_effect": 0.15,
+        "within_story_cohort_correlation": 0.8
+      },
+      {
+        "both_positive": 0.99986,
+        "het_positive": 0.99992,
+        "interaction_detected": 0.0058,
+        "qwen_positive": 0.99994,
+        "shared_family_critical": 2.3189913189950695,
+        "story_sd_assumption": 0.25,
+        "true_HET_effect": 0.2,
+        "true_Qwen_effect": 0.2,
+        "within_story_cohort_correlation": 0.0
+      },
+      {
+        "both_positive": 0.99986,
+        "het_positive": 0.99996,
+        "interaction_detected": 4e-05,
+        "qwen_positive": 0.9999,
+        "shared_family_critical": 2.3358881934484486,
+        "story_sd_assumption": 0.25,
+        "true_HET_effect": 0.2,
+        "true_Qwen_effect": 0.2,
+        "within_story_cohort_correlation": 0.5
+      },
+      {
+        "both_positive": 0.99992,
+        "het_positive": 0.99998,
+        "interaction_detected": 0.0,
+        "qwen_positive": 0.99992,
+        "shared_family_critical": 2.3291541937038205,
+        "story_sd_assumption": 0.25,
+        "true_HET_effect": 0.2,
+        "true_Qwen_effect": 0.2,
+        "within_story_cohort_correlation": 0.8
+      },
+      {
+        "both_positive": 0.25126,
+        "het_positive": 0.50086,
+        "interaction_detected": 0.01942,
+        "qwen_positive": 0.50084,
+        "shared_family_critical": 2.3189913189950695,
+        "story_sd_assumption": 0.4,
+        "true_HET_effect": 0.1,
+        "true_Qwen_effect": 0.1,
+        "within_story_cohort_correlation": 0.0
+      },
+      {
+        "both_positive": 0.33388,
+        "het_positive": 0.49938,
+        "interaction_detected": 0.01396,
+        "qwen_positive": 0.49768,
+        "shared_family_critical": 2.3358881934484486,
+        "story_sd_assumption": 0.4,
+        "true_HET_effect": 0.1,
+        "true_Qwen_effect": 0.1,
+        "within_story_cohort_correlation": 0.5
+      },
+      {
+        "both_positive": 0.3978,
+        "het_positive": 0.49882,
+        "interaction_detected": 0.00016,
+        "qwen_positive": 0.49952,
+        "shared_family_critical": 2.3291541937038205,
+        "story_sd_assumption": 0.4,
+        "true_HET_effect": 0.1,
+        "true_Qwen_effect": 0.1,
+        "within_story_cohort_correlation": 0.8
+      },
+      {
+        "both_positive": 0.79258,
+        "het_positive": 0.89034,
+        "interaction_detected": 0.02016,
+        "qwen_positive": 0.89014,
+        "shared_family_critical": 2.3189913189950695,
+        "story_sd_assumption": 0.4,
+        "true_HET_effect": 0.15,
+        "true_Qwen_effect": 0.15,
+        "within_story_cohort_correlation": 0.0
+      },
+      {
+        "both_positive": 0.81694,
+        "het_positive": 0.88906,
+        "interaction_detected": 0.01324,
+        "qwen_positive": 0.89064,
+        "shared_family_critical": 2.3358881934484486,
+        "story_sd_assumption": 0.4,
+        "true_HET_effect": 0.15,
+        "true_Qwen_effect": 0.15,
+        "within_story_cohort_correlation": 0.5
+      },
+      {
+        "both_positive": 0.84594,
+        "het_positive": 0.8917,
+        "interaction_detected": 0.0001,
+        "qwen_positive": 0.89426,
+        "shared_family_critical": 2.3291541937038205,
+        "story_sd_assumption": 0.4,
+        "true_HET_effect": 0.15,
+        "true_Qwen_effect": 0.15,
+        "within_story_cohort_correlation": 0.8
+      },
+      {
+        "both_positive": 0.98654,
+        "het_positive": 0.99296,
+        "interaction_detected": 0.02112,
+        "qwen_positive": 0.9935,
+        "shared_family_critical": 2.3189913189950695,
+        "story_sd_assumption": 0.4,
+        "true_HET_effect": 0.2,
+        "true_Qwen_effect": 0.2,
+        "within_story_cohort_correlation": 0.0
+      },
+      {
+        "both_positive": 0.98632,
+        "het_positive": 0.99304,
+        "interaction_detected": 0.01468,
+        "qwen_positive": 0.99254,
+        "shared_family_critical": 2.3358881934484486,
+        "story_sd_assumption": 0.4,
+        "true_HET_effect": 0.2,
+        "true_Qwen_effect": 0.2,
+        "within_story_cohort_correlation": 0.5
+      },
+      {
+        "both_positive": 0.98802,
+        "het_positive": 0.99262,
+        "interaction_detected": 4e-05,
+        "qwen_positive": 0.99266,
+        "shared_family_critical": 2.3291541937038205,
+        "story_sd_assumption": 0.4,
+        "true_HET_effect": 0.2,
+        "true_Qwen_effect": 0.2,
+        "within_story_cohort_correlation": 0.8
+      },
+      {
+        "both_positive": 0.06046,
+        "het_positive": 0.24414,
+        "interaction_detected": 0.01966,
+        "qwen_positive": 0.2445,
+        "shared_family_critical": 2.3189913189950695,
+        "story_sd_assumption": 0.6,
+        "true_HET_effect": 0.1,
+        "true_Qwen_effect": 0.1,
+        "within_story_cohort_correlation": 0.0
+      },
+      {
+        "both_positive": 0.1134,
+        "het_positive": 0.24072,
+        "interaction_detected": 0.02038,
+        "qwen_positive": 0.24104,
+        "shared_family_critical": 2.3358881934484486,
+        "story_sd_assumption": 0.6,
+        "true_HET_effect": 0.1,
+        "true_Qwen_effect": 0.1,
+        "within_story_cohort_correlation": 0.5
+      },
+      {
+        "both_positive": 0.16406,
+        "het_positive": 0.24244,
+        "interaction_detected": 0.00998,
+        "qwen_positive": 0.24332,
+        "shared_family_critical": 2.3291541937038205,
+        "story_sd_assumption": 0.6,
+        "true_HET_effect": 0.1,
+        "true_Qwen_effect": 0.1,
+        "within_story_cohort_correlation": 0.8
+      },
+      {
+        "both_positive": 0.30414,
+        "het_positive": 0.55016,
+        "interaction_detected": 0.02072,
+        "qwen_positive": 0.55092,
+        "shared_family_critical": 2.3189913189950695,
+        "story_sd_assumption": 0.6,
+        "true_HET_effect": 0.15,
+        "true_Qwen_effect": 0.15,
+        "within_story_cohort_correlation": 0.0
+      },
+      {
+        "both_positive": 0.38132,
+        "het_positive": 0.54656,
+        "interaction_detected": 0.01956,
+        "qwen_positive": 0.5466,
+        "shared_family_critical": 2.3358881934484486,
+        "story_sd_assumption": 0.6,
+        "true_HET_effect": 0.15,
+        "true_Qwen_effect": 0.15,
+        "within_story_cohort_correlation": 0.5
+      },
+      {
+        "both_positive": 0.4487,
+        "het_positive": 0.5479,
+        "interaction_detected": 0.00962,
+        "qwen_positive": 0.55252,
+        "shared_family_critical": 2.3291541937038205,
+        "story_sd_assumption": 0.6,
+        "true_HET_effect": 0.15,
+        "true_Qwen_effect": 0.15,
+        "within_story_cohort_correlation": 0.8
+      },
+      {
+        "both_positive": 0.681,
+        "het_positive": 0.82598,
+        "interaction_detected": 0.02176,
+        "qwen_positive": 0.82644,
+        "shared_family_critical": 2.3189913189950695,
+        "story_sd_assumption": 0.6,
+        "true_HET_effect": 0.2,
+        "true_Qwen_effect": 0.2,
+        "within_story_cohort_correlation": 0.0
+      },
+      {
+        "both_positive": 0.71694,
+        "het_positive": 0.82156,
+        "interaction_detected": 0.01896,
+        "qwen_positive": 0.82166,
+        "shared_family_critical": 2.3358881934484486,
+        "story_sd_assumption": 0.6,
+        "true_HET_effect": 0.2,
+        "true_Qwen_effect": 0.2,
+        "within_story_cohort_correlation": 0.5
+      },
+      {
+        "both_positive": 0.76212,
+        "het_positive": 0.82632,
+        "interaction_detected": 0.00952,
+        "qwen_positive": 0.82712,
+        "shared_family_critical": 2.3291541937038205,
+        "story_sd_assumption": 0.6,
+        "true_HET_effect": 0.2,
+        "true_Qwen_effect": 0.2,
+        "within_story_cohort_correlation": 0.8
+      }
+    ],
+    "seed": 2026080304,
+    "shared_draw_geometry": "H and Q jointly simulated; interaction is their paired difference",
+    "type": "Gaussian planning approximation; no XStoryCloze row, label, score, or receiver outcome is loaded"
+  },
+  "source_record_sha256": "e69c10118c8749c0feca118db14ad6ced2602440d472a416452798a6e1a75e4b",
+  "status": "OUTCOME_BLIND_COMPLETE"
+}

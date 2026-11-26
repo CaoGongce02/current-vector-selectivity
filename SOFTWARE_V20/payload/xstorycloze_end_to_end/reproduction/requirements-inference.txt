@@ -1,0 +1,4 @@
+# Direct package versions recorded in the executed container.
+numpy==2.2.6
+torch==2.11.0
+transformers==5.10.2

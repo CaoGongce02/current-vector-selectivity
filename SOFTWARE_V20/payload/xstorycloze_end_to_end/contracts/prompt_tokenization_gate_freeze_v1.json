@@ -1,0 +1,23 @@
+{
+  "schema": "iicp_xsc96_prompt_tokenization_gate_freeze_v1",
+  "status": "FROZEN_PREOUTCOME",
+  "release_coordinator": "ANONYMOUS_COORDINATOR",
+  "max_prompt_tokens": 512,
+  "truncation_policy": "reject; never truncate or change the renderer after observing a model outcome",
+  "renderer_source_sha256": "be59cd56b00800733ba22dc1b5b6682a5ac29d5ce64c27d94715bc923f3a7965",
+  "renderer_template_utf8_sha256": "ab617d7bfe264304ed94ebdfcd955d75ddde960d397a21b179798929028afbc3",
+  "stage_1_pre_model_load_audit": {
+    "scope": "every allowed formation/development prompt, both presentation orders where applicable, and every applicable fixed checkpoint",
+    "required": [
+      "per-checkpoint chat-template SHA256",
+      "rendered-prompt UTF-8 and token-ID SHA256",
+      "A and B continuation-token ID sequences and SHA256",
+      "A/B token sequences are distinct",
+      "prompt length <= 512 with zero truncation",
+      "Qwen thinking disabled"
+    ]
+  },
+  "stage_2_gate": "Before confirmation scoring, byte-verify the same tokenizer/chat-template identities and audit every target/donor prompt; any drift, A/B collision, or truncation blocks the one-shot run.",
+  "decision_use": "identity and engineering gate only; no effect-direction or accuracy criterion",
+  "failure_branch": "STOP_AND_AUDIT_INTERFACE_WITHOUT_PROMPT_OR_THRESHOLD_TUNING"
+}

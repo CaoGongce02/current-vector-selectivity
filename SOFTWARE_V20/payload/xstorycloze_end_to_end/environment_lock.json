@@ -1,0 +1,19 @@
+{
+  "schema": "xsc96_anonymous_environment_lock_v1",
+  "container_image_id": "sha256:c6c513d2fd0bb6de0fa0fdaccae9b34f1019ff19bfd66689371c20994b9e55ad",
+  "python": "3.12.13",
+  "torch": "2.11.0+cu130",
+  "transformers": "5.10.2",
+  "numpy": "2.2.6",
+  "scipy": "1.15.3",
+  "sentence_transformers": "5.1.2",
+  "rapidfuzz": "3.14.5",
+  "torch_cuda": "13.0",
+  "network_during_run": "none",
+  "model_load_dtype": "torch.bfloat16",
+  "logit_postprocessing_dtype": "torch.float32 after the model forward",
+  "audit_container_recipe": "reproduction/Dockerfile.audit",
+  "audit_requirement_record": "reproduction/requirements-audit.txt",
+  "matching_requirement_record": "reproduction/requirements-matching.txt",
+  "inference_requirement_record": "reproduction/requirements-inference.txt"
+}

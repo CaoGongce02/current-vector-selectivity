@@ -1,0 +1,56 @@
+{
+  "schema": "xstorycloze_english96_public_execution_config_v7",
+  "status": "EXECUTED_AND_RELEASED",
+  "seed": 2026080303,
+  "formation": {
+    "stories": 256,
+    "split": "official_train_mirror",
+    "rank": 2,
+    "labels_visible_to_alignment_fit": false
+  },
+  "instrument": {
+    "stories": 64,
+    "split": "official_train_mirror",
+    "outcome_tuning": false
+  },
+  "confirmation": {
+    "targets": 96,
+    "unique_donors": 96,
+    "donor_reuse": false,
+    "presentations": ["canonical_ab", "swapped_ba"]
+  },
+  "models": {
+    "gemma_3_12b_it": {"N": 48, "T1": 16, "T2": 32, "hidden_size": 3840},
+    "llama_3_2_3b_instruct": {"N": 28, "T1": 9, "T2": 18, "hidden_size": 3072},
+    "qwen3_8b": {"N": 36, "T1": 12, "T2": 24, "hidden_size": 4096},
+    "deepseek_r1_distill_qwen_7b": {"N": 28, "T1": 9, "T2": 18, "hidden_size": 3584},
+    "qwen3_14b": {"N": 40, "T1": 13, "T2": 26, "hidden_size": 5120}
+  },
+  "cohorts": {
+    "HET-3": ["gemma_3_12b_it", "llama_3_2_3b_instruct", "qwen3_8b"],
+    "Qwen-aligned": ["deepseek_r1_distill_qwen_7b", "qwen3_14b", "qwen3_8b"]
+  },
+  "mapping": {
+    "operator": "mapped_antisymmetric_odd",
+    "rank": 2,
+    "target_norm": "formation_only_float64_median_receiver_T2_delta_norm",
+    "patch_fraction": 0.5,
+    "hook": "receiver_T2_final_prompt_token"
+  },
+  "readout": {
+    "type": "teacher_forced_exact_A_B_label_log_probability",
+    "qwen_thinking": false,
+    "max_prompt_tokens": 512,
+    "reject_truncation": true,
+    "renderer_source_sha256": "be59cd56b00800733ba22dc1b5b6682a5ac29d5ce64c27d94715bc923f3a7965",
+    "renderer_template_utf8_sha256": "ab617d7bfe264304ed94ebdfcd955d75ddde960d397a21b179798929028afbc3",
+    "tokenizer_audit": "../data/tokenization/stage2_tokenizer_audit_public.jsonl",
+    "tokenizer_identity_summary": "../data/tokenization/stage2_tokenizer_identity_summary.json"
+  },
+  "arms": ["exact_zero", "generic_only", "current", "matched_donor"],
+  "physical_model_forwards": {
+    "formation_and_instrument": 4528,
+    "confirmation": 17664,
+    "total": 22192
+  }
+}

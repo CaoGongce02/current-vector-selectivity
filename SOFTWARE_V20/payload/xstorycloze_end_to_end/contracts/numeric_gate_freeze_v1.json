@@ -1,0 +1,46 @@
+{
+  "schema": "iicp_xsc96_numeric_gate_freeze_v1",
+  "created_utc": "2026-08-02T17:20:00Z",
+  "status": "FROZEN_PREOUTCOME",
+  "release_coordinator": "ANONYMOUS_COORDINATOR",
+  "simulation_input": {
+    "path": "paper_arr_2026/xstorycloze_english96_20260803/C_statistics_artifact/simulation/gate_power_simulation_v1.json",
+    "sha256": "e69c10118c8749c0feca118db14ad6ced2602440d472a416452798a6e1a75e4b"
+  },
+  "endpoint": "task-native official-gold candidate log-probability margin",
+  "independent_unit": "96 unique target story_ids",
+  "primary_family": [
+    "HET3 current minus matched_donor",
+    "Qwen_family current minus matched_donor",
+    "paired HET3-minus-Qwen_family interaction"
+  ],
+  "inference": {
+    "resamples": 10000,
+    "seed": 2026080303,
+    "method": "shared story-cluster bootstrap with one simultaneous two-sided 95% max-absolute-deviation family",
+    "story_aggregation": "equal-weight all frozen directions and both presentation swaps within story and cohort before resampling"
+  },
+  "practical_margin": 0.1,
+  "sensitivity_neighborhood": [0.05, 0.1, 0.15],
+  "cohort_branch": {
+    "POSITIVE": "simultaneous CI lower bound > 0 and point estimate >= 0.10",
+    "NEGATIVE": "simultaneous CI upper bound <= 0",
+    "PRACTICALLY_NULL": "simultaneous CI is wholly inside [-0.10,+0.10]",
+    "INCONCLUSIVE": "all other cases, including positive CI with point estimate below 0.10"
+  },
+  "interaction_branch": {
+    "HET_GREATER": "point >= +0.10 and simultaneous CI excludes 0",
+    "QWEN_GREATER": "point <= -0.10 and simultaneous CI excludes 0",
+    "PRACTICALLY_NULL": "simultaneous CI wholly inside [-0.10,+0.10]",
+    "INCONCLUSIVE": "all other cases"
+  },
+  "overall_branch": {
+    "BOTH_SYSTEMS_CONFIRMED": "both cohort branches POSITIVE; interaction reported independently and need not be null",
+    "HET_ONLY": "HET3 POSITIVE and Qwen_family not POSITIVE",
+    "QWEN_ONLY": "Qwen_family POSITIVE and HET3 not POSITIVE",
+    "NEITHER_SUPPORTED": "both cohorts are NEGATIVE or PRACTICALLY_NULL",
+    "MIXED_OR_INCONCLUSIVE": "all remaining combinations"
+  },
+  "reporting": "Always report point estimates, simultaneous intervals, n, absolute accuracy, flips, all path/receiver cells, and 0.05/0.10/0.15 sensitivity. Gate labels never replace continuous evidence.",
+  "accuracy_gate": "none; accuracy is secondary/descriptive"
+}

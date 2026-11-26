@@ -1,0 +1,7 @@
+{
+  "arm_comparisons": 4608,
+  "baseline_sha256": "26b5a3da97674360419231bb74c83023cb28d2230c0f75f2df442d180bc38fce",
+  "mismatches": [],
+  "rows": 2304,
+  "status": "EXACT_BASELINE_BRIDGE_PASS"
+}

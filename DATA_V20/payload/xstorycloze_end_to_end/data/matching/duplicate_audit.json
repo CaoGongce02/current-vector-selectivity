@@ -1,0 +1,8 @@
+{
+  "all_assigned_edges_passed_duplicate_gates": true,
+  "exact_normalized_duplicate_renderings": 0,
+  "near_duplicate_gate": {
+    "max_char_trigram_jaccard": 0.8,
+    "max_normalized_levenshtein_similarity": 0.92
+  }
+}

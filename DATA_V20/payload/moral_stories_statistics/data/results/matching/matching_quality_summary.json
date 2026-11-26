@@ -1,0 +1,126 @@
+{
+  "schema": "arr_v1_matching_quality_v1",
+  "source_sha256": {
+    "matching_assignments": "b14edd305d28258029b4b04a60c0a04f19e593621e6eb3ef386d277c09c9bd6f",
+    "matching_example_text": "5e595c76f9d63cd6f616fe30b5bd16e0efa2ca96b444a013c0c1eed971f6a98f"
+  },
+  "summary": {
+    "score_definition": {
+      "assignment": "same-answer Hungarian one-to-one assignment; fixed points forbidden",
+      "event_weight": 0.2,
+      "higher_is_more_similar": true,
+      "length_weight": 0.1,
+      "lexical_features": "TF-IDF unigrams and bigrams within topic/norm/event fields",
+      "norm_weight": 0.3,
+      "topic_weight": 0.4
+    },
+    "semantic_hard": {
+      "fixed_points": 0,
+      "n": 128,
+      "same_answer": 128,
+      "semantic_rank": {
+        "maximum": 23,
+        "median": 1.0,
+        "rank_le_1_rate": 0.5234375,
+        "rank_le_2_rate": 0.7109375,
+        "rank_le_5_rate": 0.890625
+      },
+      "similarity_components": {
+        "event": {
+          "maximum": 0.1285142438148229,
+          "mean": 0.028246131823330536,
+          "median": 0.02183603329696455,
+          "minimum": 0.0014820973752895197,
+          "q25": 0.013075698463655881,
+          "q75": 0.04027487590272648
+        },
+        "length": {
+          "maximum": 1.0,
+          "mean": 0.9161914278253515,
+          "median": 0.939250768800671,
+          "minimum": 0.6912065439672802,
+          "q25": 0.8777777777777778,
+          "q75": 0.9738219895287958
+        },
+        "norm": {
+          "maximum": 0.47009338047386434,
+          "mean": 0.1722140340590358,
+          "median": 0.16276577993773084,
+          "minimum": 0.0,
+          "q25": 0.1051719110171547,
+          "q75": 0.2509493700638269
+        },
+        "score": {
+          "maximum": 0.2636192159183678,
+          "mean": 0.16608472561870874,
+          "median": 0.16272458150180646,
+          "minimum": 0.11240139727555622,
+          "q25": 0.1501259491852427,
+          "q75": 0.1799370823380793
+        },
+        "topic": {
+          "maximum": 0.16837797267865226,
+          "mean": 0.04288036563449187,
+          "median": 0.03557302984553014,
+          "minimum": 0.005170997715450078,
+          "q25": 0.021093961264566384,
+          "q75": 0.05724561166740891
+        }
+      }
+    },
+    "shuffled": {
+      "fixed_points": 0,
+      "n": 128,
+      "same_answer": 128,
+      "semantic_rank": {
+        "maximum": 63,
+        "median": 30.0,
+        "rank_le_1_rate": 0.0078125,
+        "rank_le_2_rate": 0.0390625,
+        "rank_le_5_rate": 0.09375
+      },
+      "similarity_components": {
+        "event": {
+          "maximum": 0.09615027087305408,
+          "mean": 0.022359076183259125,
+          "median": 0.017934286344439616,
+          "minimum": 0.0,
+          "q25": 0.01002784350426901,
+          "q75": 0.02751190108973922
+        },
+        "length": {
+          "maximum": 1.0,
+          "mean": 0.8786829247511482,
+          "median": 0.8889342393622498,
+          "minimum": 0.5844444444444444,
+          "q25": 0.825305944055944,
+          "q75": 0.9453551912568305
+        },
+        "norm": {
+          "maximum": 0.26801202423280474,
+          "mean": 0.03607562161596704,
+          "median": 0.018438917610399362,
+          "minimum": 0.0,
+          "q25": 0.006468002381115736,
+          "q75": 0.04287808196558187
+        },
+        "score": {
+          "maximum": 0.1856801753718199,
+          "mean": 0.1130111804997862,
+          "median": 0.10962937495533176,
+          "minimum": 0.08185054398223071,
+          "q25": 0.10036736352759551,
+          "q75": 0.1232121163662199
+        },
+        "topic": {
+          "maximum": 0.11272865797647083,
+          "mean": 0.024620965758073626,
+          "median": 0.0188700009755573,
+          "minimum": 0.0031984606635981896,
+          "q25": 0.011956731937342122,
+          "q75": 0.03212509305691511
+        }
+      }
+    }
+  }
+}

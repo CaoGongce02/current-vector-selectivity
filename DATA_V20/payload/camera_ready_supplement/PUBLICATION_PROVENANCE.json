@@ -1,0 +1,29 @@
+{
+  "executed_runner_sha256": "9e8fb0d430d05226146170c562db9fd92ccb103c9c579015f1fcbebf0ea3d161",
+  "freeze_id": "FROZEN_SUPPLEMENTARY_RESULTS_ARR4041_20261126_V1",
+  "freeze_sha256": "6032a3c3663676161ced76662d2d9439373666627409109b0ca71ec2df432e61",
+  "frozen_result_hashes": {
+    "moral_dependency_results.json": "0fa98d184cb7c18fb0b942b6ef8456ed5bd26521f6fe4c80bb5f546056b55945",
+    "rank_alpha_results.json": "2ba1f9385162fa7ca2ac1eb221fd9069b86fb2a9ccbd4c151f6d2e4d9c41feb0",
+    "xstory_shuffled_results.json": "4a033eaef38cc4029dd4c89cc78c84742e52db0e38d5bb58a402b3a12c868ca8"
+  },
+  "historical_shuffled_row_sha256": "3c2fbdcb3940da91e5ae5e7c04192a004590d24ca1993f96b05cda3a8385877b",
+  "portability_changes": [
+    "CLI paths",
+    "published configuration filename",
+    "portable runtime adapter",
+    "stage1 status and current input hash binding instead of private historical pathname hashes"
+  ],
+  "public_gpu_rerun_in_packaging": false,
+  "public_runner_sha256": "381decdae00cfb3bf4a721cef01e9c75f91219bb3c428fa2d5f000e2f8dae2bc",
+  "public_shuffled_row_sha256": "e70382d411ac8df77c23e7a9200026dc7d4c0b3f0749058f2697ec4b8580127e",
+  "row_redaction": "shuffled run_id only; no scores, token hashes, norms, identities or assignments changed",
+  "unchanged_core_functions": [
+    "core",
+    "check_contract",
+    "row_key",
+    "verify_bridge",
+    "extract (configuration pathname only)",
+    "evaluate (configuration pathname only)"
+  ]
+}

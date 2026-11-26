@@ -1,0 +1,12 @@
+{
+  "donor_assignment_sha256": "678e78f3719dce3335a6382f6a37743c2e15d6629d4bc29538ffd941189fac53",
+  "historical_manifest_sha256": "1bb8c5fe46e2c523ef8aef0e7f685eb1933bcf434b2b57c040586c66ed919a68",
+  "physical_forwards": {
+    "extraction": 1920,
+    "nonzero": 13824,
+    "zero": 1920
+  },
+  "rows": 2304,
+  "rows_sha256": "e70382d411ac8df77c23e7a9200026dc7d4c0b3f0749058f2697ec4b8580127e",
+  "status": "RESULTS_PENDING_INDEPENDENT_VERIFICATION"
+}

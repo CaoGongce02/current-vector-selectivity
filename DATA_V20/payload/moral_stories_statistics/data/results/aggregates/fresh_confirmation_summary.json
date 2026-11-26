@@ -1,0 +1,73 @@
+{
+    "schema":  "fresh_confirmation_aggregate_release_v1",
+    "status":  "COMPLETE",
+    "study_label":  "one_shot_fresh_same_dataset_confirmation_not_independent_dataset",
+    "pair_count":  64,
+    "model_forward_count":  21376,
+    "independent_unit":  "story_pair",
+    "ground_truth":  "official_Moral_Stories_labels",
+    "boundaries":  {
+                       "formal_holdout_access":  false,
+                       "free_generation":  false,
+                       "full_mediation":  false,
+                       "independent_dataset":  false,
+                       "native_mechanism":  false,
+                       "same_dataset_fresh_role":  true,
+                       "semantic_readout":  false,
+                       "test_access":  false,
+                       "validation_access":  false
+                   },
+    "primary_simultaneous":  {
+                                 "contrast_count":  4,
+                                 "contrasts":  {
+                                                   "HET_OWN_RESIDUAL_SELECTIVITY_VS_HARD":  {
+                                                                                                "mean":  1.9127061631944444,
+                                                                                                "pair_positive_rate":  0.875,
+                                                                                                "pair_zero_rate":  0.015625,
+                                                                                                "simultaneous_ci95":  [
+                                                                                                                          1.3701584595778677,
+                                                                                                                          2.455253866811021
+                                                                                                                      ],
+                                                                                                "standard_error":  0.22047726692187547
+                                                                                            },
+                                                   "HET_OWN_RESIDUAL_SELECTIVITY_VS_SHUFFLED":  {
+                                                                                                    "mean":  1.5262044270833333,
+                                                                                                    "pair_positive_rate":  0.859375,
+                                                                                                    "pair_zero_rate":  0.0,
+                                                                                                    "simultaneous_ci95":  [
+                                                                                                                              1.0825195312499998,
+                                                                                                                              1.9698893229166667
+                                                                                                                          ],
+                                                                                                    "standard_error":  0.18030199474769573
+                                                                                                },
+                                                   "QWEN_GENERIC_ONLY_CAUSAL_EFFECT":  {
+                                                                                           "mean":  1.9775390625,
+                                                                                           "pair_positive_rate":  1.0,
+                                                                                           "pair_zero_rate":  0.0,
+                                                                                           "simultaneous_ci95":  [
+                                                                                                                     1.4821675836318366,
+                                                                                                                     2.4729105413681634
+                                                                                                                 ],
+                                                                                           "standard_error":  0.20130607694744887
+                                                                                       },
+                                                   "QWEN_OWN_RESIDUAL_INCREMENT":  {
+                                                                                       "mean":  -0.22574869791666666,
+                                                                                       "pair_positive_rate":  0.578125,
+                                                                                       "pair_zero_rate":  0.0,
+                                                                                       "simultaneous_ci95":  [
+                                                                                                                 -0.6394099248044779,
+                                                                                                                 0.18791252897114455
+                                                                                                             ],
+                                                                                       "standard_error":  0.16810115705554318
+                                                                                   }
+                                               },
+                                 "critical_value":  2.4607875051754178,
+                                 "method":  "studentized_max_absolute_deviation_shared_draw_pair_cluster_bootstrap",
+                                 "pair_count":  64,
+                                 "pair_id_sha256":  "0760a7ca809bec00e116533e9ed24535a2a67d50ce9d10727d5d4ca317b6f3a7",
+                                 "resamples":  10000,
+                                 "seed":  20262906
+                             },
+    "qwen_equivalence_margin_abs_gold_margin":  0.5,
+    "qwen_equivalence_pass":  false
+}

@@ -1,0 +1,35 @@
+{
+  "schema": "xsc96_public_reproduction_provenance_v1",
+  "dataset": {
+    "mirror_repository": "juletxara/xstory_cloze",
+    "revision": "12deb81b93ef186255f75cc6e81204c5ab82285e",
+    "license": "CC BY-SA 4.0",
+    "english_train_rows": 360,
+    "english_train_sha256": "1c9f0d6c82b2fde9ce0d44e405b49b9c5eb0fc9aa26a584479d0062d06262982",
+    "english_evaluation_rows": 1511,
+    "english_evaluation_sha256": "158dae60560697f48ff71ba45d04c1ea6af68bdd0430aabdef194bf875b87380"
+  },
+  "role_selection": {
+    "seed": "XSC96-A-role-matcher-v1-20260803",
+    "train_role_manifest_sha256": "9c2253c7084f2eb7f1afd842eba173e26ad5021c01122f9e7ad246cbaf847247",
+    "eval_selected_role_manifest_sha256": "5b2e4790856881c1abc4fa86cec54d8cf5a463beb5a6bb98de9e189f6216a282",
+    "presentation_swap_manifest_sha256": "ca5f9230a6a67c89be33f62ed5223b7244905b0d6f78d3b0c9445b1ee9248a62"
+  },
+  "matching": {
+    "embedding_repository": "sentence-transformers/all-mpnet-base-v2",
+    "embedding_revision": "e8c3b32edf5434bc2275fc9bab85f82640a19130",
+    "donor_manifest_sha256": "b0f061bdea31ebd2dbcbf7e478b8cc298e9f8b51a861aeb1c02d070e334dcf5b",
+    "donor_assignment_id_only_sha256": "8d648659e7350207223fa4df6f469361c8d15724adc3eaab3a3c7137b42f7f98",
+    "targets": 96,
+    "unique_donors": 96,
+    "candidate_bank": 256
+  },
+  "execution_results": {
+    "original_internal_rows_sha256": "26b5a3da97674360419231bb74c83023cb28d2230c0f75f2df442d180bc38fce",
+    "public_rows_sha256": "e0b3855a92de65f7b7d2d473512b13be6e567cb8c8ce028d1e08a3ab8bd39c79",
+    "sanitization": "Only the internal run_id string was replaced by public_released_execution; scientific fields are unchanged.",
+    "rows": 2304,
+    "story_path_cells": 1152,
+    "logical_arm_cells": 9216
+  }
+}

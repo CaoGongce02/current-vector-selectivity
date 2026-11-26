@@ -1,0 +1,13 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "iicp_xsc96_model_row_schema_v1",
+  "row_required": [
+    "schema", "run_id", "story_id", "cohort", "sender_model", "receiver_model", "directed_path", "presentation_swap_id", "readout_repetition_id",
+    "official_label_sha256", "official_evaluator_id", "candidate_order_sha256", "answer_position_randomized", "arms"
+  ],
+  "row_constants": {"schema": "iicp_xsc96_receiver_result_row_v1"},
+  "arms_required": ["exact_zero", "generic_only", "current", "matched_donor"],
+  "arm_required": ["gold_candidate_margin", "correct", "decided", "raw_norm", "rescale_factor", "final_norm", "hook_fire_count", "prompt_token_sha256"],
+  "forbidden": ["story_text", "candidate_text", "gold_candidate_text", "receiver_generation", "validation_payload", "test_payload", "formal_holdout_payload"],
+  "atomic_unit": "one story x cohort/path x frozen presentation swap x frozen readout repetition; all four arms co-reside in the same row"
+}

@@ -1,0 +1,61 @@
+{
+  "arms": [
+    {
+      "arm": "semantic_hard",
+      "component_deletion_estimable_count": 18,
+      "component_deletion_max_mean": 1.997066570881226,
+      "component_deletion_min_mean": 1.8229166666666665,
+      "component_sizes": [
+        25,
+        6,
+        3,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "largest_component_size": 25,
+      "mean_effect": 1.9127061631944444,
+      "n_connected_components": 18,
+      "n_edges": 53,
+      "n_graph_nodes": 64,
+      "n_target": 64,
+      "node_deletion_max_mean": 2.0398451730418943,
+      "node_deletion_min_mean": 1.8229166666666665,
+      "node_deletion_min_retained_targets": 61
+    },
+    {
+      "arm": "shuffled",
+      "component_deletion_estimable_count": 0,
+      "component_deletion_max_mean": null,
+      "component_deletion_min_mean": null,
+      "component_sizes": [
+        64
+      ],
+      "largest_component_size": 64,
+      "mean_effect": 1.5262044270833333,
+      "n_connected_components": 1,
+      "n_edges": 126,
+      "n_graph_nodes": 64,
+      "n_target": 64,
+      "node_deletion_max_mean": 1.6053620218579234,
+      "node_deletion_min_mean": 1.3920765027322406,
+      "node_deletion_min_retained_targets": 61
+    }
+  ],
+  "primary_interval_interpretation": "conditional_on_frozen_donor_pool_and_assignment",
+  "schema": "moral_stories_donor_overlap_sensitivity_v7",
+  "sensitivity_interpretation": "deterministic_deletion_ranges_not_replacement_confidence_intervals",
+  "status": "post_outcome_integrity_sensitivity"
+}

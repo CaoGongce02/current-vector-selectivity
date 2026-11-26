@@ -1,0 +1,63 @@
+{
+  "accuracy": "descriptive secondary; separately identified from margin",
+  "analysis_status": "post_outcome_sensitivity_on_previous_evaluation_roles",
+  "baseline_bridge_forwards": 9216,
+  "baseline_bridge_not_replacement": true,
+  "bootstrap_replicates": 10000,
+  "bridge_gate": "all 4608 arm margins within 1e-5 of published baseline; prompt/candidate hashes identical",
+  "chat_date": "02 Aug 2026",
+  "confidence_interval": "95% standardized maximum absolute deviation; common story resampling draws",
+  "configs": [
+    [
+      "r2_a05",
+      2,
+      0.5
+    ],
+    [
+      "r4_a05",
+      4,
+      0.5
+    ],
+    [
+      "r6_a05",
+      6,
+      0.5
+    ],
+    [
+      "r8_a05",
+      8,
+      0.5
+    ],
+    [
+      "r2_a025",
+      2,
+      0.25
+    ],
+    [
+      "r2_a10",
+      2,
+      1.0
+    ]
+  ],
+  "created_unix": 1795630495.9787164,
+  "dtype": "bfloat16",
+  "estimand": "gold_margin(current)-gold_margin(assigned_matched_donor)",
+  "executed_runner_sha256": "9e8fb0d430d05226146170c562db9fd92ccb103c9c579015f1fcbebf0ea3d161",
+  "extraction_forwards": 1920,
+  "historical_baseline_reused": true,
+  "historical_contract_sha256": "fee34ef04966911d8031f3285c363bbbb99b91ed5a0459a0b89d142f6dd114b2",
+  "input_sha256": {
+    "public/donor_assignment_id_only.jsonl": "8d648659e7350207223fa4df6f469361c8d15724adc3eaab3a3c7137b42f7f98"
+  },
+  "interpretation": "report all signs and intervals; no configuration selection; historical primary family unchanged",
+  "max_prompt_tokens": 512,
+  "new_configuration_forwards": 46080,
+  "no_new_protected_rows": true,
+  "publication_projection": true,
+  "runner_sha256": "381decdae00cfb3bf4a721cef01e9c75f91219bb3c428fa2d5f000e2f8dae2bc",
+  "schema": "arr4041_rank_alpha_sensitivity_v1",
+  "seed_bootstrap": 2026112601,
+  "seed_execution": 2026080303,
+  "supplementary_family": "15 contrasts: HET, Qwen, paired HET-Qwen for each of 5 added configurations",
+  "unit": "96 target stories; paths and orders averaged within story"
+}

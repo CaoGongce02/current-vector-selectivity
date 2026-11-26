@@ -1,0 +1,15 @@
+{
+  "files": {
+    "r2_a025.jsonl": "f2b24d73e874706fe2dad3f849231a982b754ff1d89efd048f6d2bde7c0cff11",
+    "r2_a10.jsonl": "44362b410d4bff0bd08dccc3ee7750316bc848843f6c033ce6e2c8b63661d908",
+    "r4_a05.jsonl": "11ae5e306f2f4f565d973653cd5a20bea6f0f98316fdb2e4752a7d656f78c2f5",
+    "r6_a05.jsonl": "8bcacfb04c8762cf97d049fa97f7d7e9acb58110e686851b80956c504df6aa7b",
+    "r8_a05.jsonl": "c7d2cd49041138f0f0cb9fd06d6fb2688a28990f329784eb659786e2d22729bc"
+  },
+  "model": "llama_3_2_3b_instruct",
+  "phase": "sensitivity",
+  "physical_forwards": 7680,
+  "rows": 1920,
+  "status": "COMPLETED_PENDING_VERIFICATION",
+  "wall_seconds": 70.35720562934875
+}

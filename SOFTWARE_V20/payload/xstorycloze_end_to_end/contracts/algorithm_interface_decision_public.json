@@ -1,0 +1,93 @@
+{
+  "schema": "iicp_xsc96_algorithm_interface_decision_v1",
+  "created_utc": "2026-08-02T17:20:00Z",
+  "status": "RELEASED_EXECUTED_CONFIGURATION",
+  "scope": "XStoryCloze-English 96-target compact confirmation only",
+  "immutable_sources": {
+    "formation_alignment": {
+      "path": "execution/vendor/e3_alignment_core_v1.py",
+      "sha256": "56d2cd9ac5b96c3b5133aec8440fbec7f6f061e826c375d3b67cb55cd21b2a8c",
+      "api": ["AlignmentConfig", "fit_fixed_rank_gcca", "state_to_arrays", "array_bundle_sha256"],
+      "configuration": {
+        "shared_rank": 2,
+        "pca_rank_max": 64,
+        "pca_eigenvalue_relative_floor": 1e-8,
+        "encoder_ridge_relative": 0.1,
+        "decoder_ridge_relative": 0.0
+      }
+    },
+    "mean_free_odd_application": {
+      "path": "execution/vendor/d1_odd_operator_v1.py",
+      "sha256": "d807e8f6e3cf25f51d83c12f33d41ffa545d5e75d687defafcb051380b0684ab",
+      "api": ["encode_view_odd", "decode_view_odd", "mapped_antisymmetric_odd"],
+      "historical_runtime_corroboration_sha256": "69ad9178e4450b5de5bc1e93e93738a002b69b4b34b6c327b44d4ebd1ee28751"
+    }
+  },
+  "cohorts": {
+    "HET3": ["gemma_3_12b_it", "llama_3_2_3b_instruct", "qwen3_8b"],
+    "Qwen_family": ["deepseek_r1_distill_qwen_7b", "qwen3_14b", "qwen3_8b"]
+  },
+  "directed_paths": "all six ordered sender!=receiver paths within each cohort; 12 total",
+  "formation": {
+    "stories": 256,
+    "views_per_cohort": "T1 and T2 for each of the three cohort models; six views",
+    "sender_variant_render": "identical context plus exactly one candidate ending",
+    "paired_delta": "T1/T2 state for displayed candidate B minus state for displayed candidate A",
+    "label_access_during_fit": false,
+    "states": "fit two independent task-specific rank-2 cohort states; historical Moral Stories state bytes are implementation references only"
+  },
+  "receiver_target_norm": {
+    "rule": "For each receiver, float64 median of L2 norms of its T2 B-minus-A paired deltas over the same 256 formation stories.",
+    "calibration_role": "formation only",
+    "development_or_confirmation_outcome_access": false
+  },
+  "application": {
+    "operator": "exact mean-free odd rank-2 mapping",
+    "orientation": "multiply mapped B-minus-A direction by +1 for displayed B-correct and -1 for displayed A-correct",
+    "rescaling": "each nonzero complete direction independently rescaled to the receiver target norm with float64 intermediates and frozen FP32 cast",
+    "patch_fraction": 0.5,
+    "hook": "receiver T2 layer, last prompt token, exactly one fire",
+    "swap_rule": "receiver A/B presentation swap changes prompt order and gold display label but preserves the same story-attached oriented patch",
+    "required_audits": ["delta swap negation", "mapped oddness", "final norm identity", "hook fire count", "candidate token identity", "no truncation"]
+  },
+  "arms": {
+    "exact_zero": "no patch",
+    "generic_only": "within displayed official answer class and direction, arithmetic mean of formation oriented rescaled directions, then rescaled once to receiver target norm",
+    "current": "target story oriented complete direction",
+    "matched_donor": "Role-A selected unique same-displayed-answer donor oriented complete direction"
+  },
+  "readout": {
+    "type": "task-native teacher-forced A/B answer-label log probability",
+    "prompt_content": "receiver-visible context plus both displayed candidate endings",
+    "primary": "official-gold log-probability minus incorrect-answer log-probability",
+    "secondary": "official-label paired accuracy",
+    "qwen_thinking": "disabled",
+    "final_renderer_and_token_ids": "must be byte/hash-bound and verified for all five checkpoints in the final launch contract"
+  },
+  "roles": {
+    "development_instrument": "64 train stories for predeclared hook/readout/swap/dynamic-range checks only",
+    "train_reserve": "40 stories unopened",
+    "confirmation": "96 evaluation targets plus exactly their 96 selected unique donors; textual donor candidates not selected by Role A receive no model forward"
+  },
+  "physical_cache": {
+    "exact_zero": "one physical unpatched score per identical receiver-model, target-story, presentation, deterministic prompt and answer-token identity; logical rows may reference it only with exact cache-key and output-hash equality",
+    "nonzero_arms": "no cross-direction cache for generic_only, current, or matched_donor",
+    "accounting": "report physical model.forward calls, logical scored cells, and cache hits separately"
+  },
+  "minimum_sender_extraction_forwards": {
+    "formation": 2560,
+    "development_instrument": 640,
+    "confirmation_targets": 960,
+    "selected_donors": 960,
+    "total": 5120,
+    "definition": "two ending variants times five models times story count"
+  },
+  "prohibited": [
+    "use centered encode_view during scientific application",
+    "fit on development, targets, donors, or outcomes",
+    "extract all textual donor candidates after matching",
+    "change models, layers, rank, alpha, arms, readout family, or target count",
+    "use train reserve",
+    "interpret repeated directions or swaps as independent units"
+  ]
+}

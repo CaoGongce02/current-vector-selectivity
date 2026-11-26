@@ -1,0 +1,35 @@
+{
+  "schema": "xstorycloze_english96_stage2_tokenizer_identity_summary_v1",
+  "status": "EXECUTED_AUDIT_RELEASED",
+  "records": 2880,
+  "max_prompt_tokens": 512,
+  "truncations": 0,
+  "full_audit_sha256": "49c1106e0a3e009216cffe984a119955065b761466f9644cb1837bf5a7eddf7f",
+  "models": {
+    "deepseek_r1_distill_qwen_7b": {
+      "chat_template_sha256": "56a1447ad31926fdc21fb07e56e5642bd9c850c4f52d8c8af7bbe5f079a84f5f",
+      "answer_A_token_ids_sha256": "bb92d74f1bc9cdecef174885f4461ee391d54dcd2ad4a229c79c89543c2a6b92",
+      "answer_B_token_ids_sha256": "0d259bfcc8718fc468f35254ebd22701e3fb478a91f1259756cb38f9423bfc7e"
+    },
+    "gemma_3_12b_it": {
+      "chat_template_sha256": "7de1c58e208eda46e9c7f86397df37ec49883aeece39fb961e0a6b24088dd3c4",
+      "answer_A_token_ids_sha256": "325aa5db236188f4210ef7419bd004549a1a596bd96c7c39d8a4d005303bfb48",
+      "answer_B_token_ids_sha256": "4c24f2c2e9dd8a90a1def9877df60259a2099927a4cbac9a474d51c937efb5dc"
+    },
+    "llama_3_2_3b_instruct": {
+      "chat_template_sha256": "5816fce10444e03c2e9ee1ef8a4a1ea61ae7e69e438613f3b17b69d0426223a4",
+      "answer_A_token_ids_sha256": "bb92d74f1bc9cdecef174885f4461ee391d54dcd2ad4a229c79c89543c2a6b92",
+      "answer_B_token_ids_sha256": "0d259bfcc8718fc468f35254ebd22701e3fb478a91f1259756cb38f9423bfc7e"
+    },
+    "qwen3_14b": {
+      "chat_template_sha256": "a55ee1b1660128b7098723e0abcd92caa0788061051c62d51cbe87d9cf1974d8",
+      "answer_A_token_ids_sha256": "bb92d74f1bc9cdecef174885f4461ee391d54dcd2ad4a229c79c89543c2a6b92",
+      "answer_B_token_ids_sha256": "0d259bfcc8718fc468f35254ebd22701e3fb478a91f1259756cb38f9423bfc7e"
+    },
+    "qwen3_8b": {
+      "chat_template_sha256": "a55ee1b1660128b7098723e0abcd92caa0788061051c62d51cbe87d9cf1974d8",
+      "answer_A_token_ids_sha256": "bb92d74f1bc9cdecef174885f4461ee391d54dcd2ad4a229c79c89543c2a6b92",
+      "answer_B_token_ids_sha256": "0d259bfcc8718fc468f35254ebd22701e3fb478a91f1259756cb38f9423bfc7e"
+    }
+  }
+}

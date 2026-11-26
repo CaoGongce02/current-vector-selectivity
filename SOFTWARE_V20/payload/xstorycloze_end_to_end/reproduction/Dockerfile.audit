@@ -1,0 +1,6 @@
+FROM python:3.12.13-slim
+WORKDIR /artifact
+COPY reproduction/requirements-audit.txt /tmp/requirements-audit.txt
+RUN pip install --no-cache-dir -r /tmp/requirements-audit.txt
+COPY . /artifact
+CMD ["python", "verify/verify_artifact_release.py"]

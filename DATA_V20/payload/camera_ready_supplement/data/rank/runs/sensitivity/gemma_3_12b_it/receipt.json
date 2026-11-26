@@ -1,0 +1,15 @@
+{
+  "files": {
+    "r2_a025.jsonl": "d15c44d66b10f070a72d739d6a2a250138580b6996d61361c9a3e909cf703226",
+    "r2_a10.jsonl": "37c4c244515a002623c5e027e85252f2b6bc9bc86ad3e2ced16430b5bcc66897",
+    "r4_a05.jsonl": "d1c913fd8730869e6e4d16d7a279b778223829ccd78fa70b98623201bd5080a0",
+    "r6_a05.jsonl": "d69c8ff8432686256b9f48569e2f13830a3586c68b4dabbffb97e51338f32846",
+    "r8_a05.jsonl": "af4394102a1f4a088e4a1a0ae4f6792df056f74cb2bf94399408f50c14f33ece"
+  },
+  "model": "gemma_3_12b_it",
+  "phase": "sensitivity",
+  "physical_forwards": 7680,
+  "rows": 1920,
+  "status": "COMPLETED_PENDING_VERIFICATION",
+  "wall_seconds": 188.8850293159485
+}

@@ -1,0 +1,22 @@
+{
+  "eval": {
+    "donor_candidates": 256,
+    "donors_by_answer": {
+      "1": 128,
+      "2": 128
+    },
+    "targets": 96,
+    "targets_by_answer": {
+      "1": 48,
+      "2": 48
+    },
+    "untouched_reserve": 1159
+  },
+  "eval_full_payload_decoded": 352,
+  "eval_untouched_reserve_full_payload_decoded": 0,
+  "train": {
+    "development_instrument": 64,
+    "formation": 256,
+    "train_reserve": 40
+  }
+}

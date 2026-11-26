@@ -1,0 +1,15 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "iicp_xsc96_role_c_outcome_handoff_release_schema_v1",
+  "required": [
+    "schema", "status", "release_coordinator", "release_authority_sha256", "final_scientific_contract_path", "final_scientific_contract_sha256",
+    "analysis_source_manifest_sha256", "outcome_root_path", "outcome_manifest_path", "outcome_manifest_sha256", "run_id"
+  ],
+  "constants": {
+    "schema": "iicp_xsc96_role_c_outcome_handoff_release_v1",
+    "status": "XSC96_ROLE_C_OUTCOME_HANDOFF_RELEASE",
+    "release_coordinator": "ANONYMOUS_COORDINATOR",
+    "release_authority_sha256": "34f13656190e8db0f8352ee16723d2100d61722d018407b767794bf9f8801799"
+  },
+  "fail_closed": "Role C must parse this release and verify every bound hash before opening an outcome manifest, outcome row, or final scientific contract."
+}

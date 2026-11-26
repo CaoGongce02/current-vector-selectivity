@@ -1,0 +1,32 @@
+{
+  "schema": "iicp_xsc96_terminal_matcher_quality_summary_v1",
+  "status": "COMPLETE_DESCRIPTIVE_CONSTRUCT_AUDIT",
+  "n_assignments": 96,
+  "metric": "all-mpnet-base-v2_cosine_exact_revision_e8c3b32edf5434bc2275fc9bab85f82640a19130",
+  "absolute_cosine": {
+    "min": 0.5086685419082642,
+    "p05": 0.5432447791099548,
+    "q1": 0.6152207255363464,
+    "median": 0.6685185730457306,
+    "mean": 0.6584365249921879,
+    "q3": 0.69803087413311,
+    "p95": 0.7435603886842728,
+    "max": 0.843985378742218
+  },
+  "assignment": {
+    "same_answer_all": true,
+    "unique_donors": 96,
+    "target_count": 96
+  },
+  "fixed_blind_review": {
+    "n": 16,
+    "strong": 7,
+    "moderate": 6,
+    "weak": 3,
+    "strong_or_moderate": 13,
+    "strong_or_moderate_rate": 0.8125
+  },
+  "construct_boundary": "The fixed review supports a meaningfully related but heterogeneous receiver-visible donor construct. It does not justify calling every donor a same-scenario counterfactual or near paraphrase. The assignment is retained unchanged and the primary inference remains conditional on the frozen donor bank/assignment.",
+  "source_joined_rows_sha256": "d658f4178a12387ccab0b81e7bad84b9b4e5d68801b08abd7908639eb2b9e9db",
+  "blind_review_adjudication_sha256": "ad2c2c68c4a260c33060a9fbe14c2261021acdef9ff7ca17039edc7d1e864e0a"
+}

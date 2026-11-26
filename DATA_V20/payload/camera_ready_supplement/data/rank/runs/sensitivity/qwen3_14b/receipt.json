@@ -1,0 +1,15 @@
+{
+  "files": {
+    "r2_a025.jsonl": "d9ee4c86f922820c25aab214fca40157fabf968c46a300b42355dc2072353975",
+    "r2_a10.jsonl": "f3802f4f50baf8d8bdaf7ad5c1309450bfbd87054618db5af0859d38bf6fb91b",
+    "r4_a05.jsonl": "62698368b6442ce3cff6f2c9c135547a950af78c504311866f85f2d2083e1ef4",
+    "r6_a05.jsonl": "220c36253d23bf192db511fc418370dcabfe446855771c9efbcda4534906effb",
+    "r8_a05.jsonl": "81e39c471299c167d3f860f38cc5bd677168e3dfb806e2ac1312226a0cb1401b"
+  },
+  "model": "qwen3_14b",
+  "phase": "sensitivity",
+  "physical_forwards": 7680,
+  "rows": 1920,
+  "status": "COMPLETED_PENDING_VERIFICATION",
+  "wall_seconds": 151.42428994178772
+}

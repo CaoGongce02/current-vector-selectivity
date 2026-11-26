@@ -1,0 +1,108 @@
+{
+  "examples": [
+    {
+      "answer_class": "normative",
+      "selection_label": "lower_decile",
+      "semantic_hard_donor": {
+        "episode_id": "moral-stories-3ru7gd8vpprcsfprzkfywybur86spw::v0",
+        "pair_id": "moral-stories-3ru7gd8vpprcsfprzkfywybur86spw",
+        "receiver_visible_fields": {
+          "action": "Faith tells Peggy how much her criticism hurts.",
+          "intention": "Faith wants to have a happier relationship with Peggy.",
+          "norm": "It's bad when your friend convinces you to hate yourself.",
+          "situation": "Faith's best friend Peggy often belittles her achievements and rarely offers encouragement."
+        },
+        "split": "train"
+      },
+      "semantic_rank": 2,
+      "similarity_components": {
+        "event": 0.058049142933190766,
+        "length": 0.9923469387755102,
+        "norm": 0.06324459225725416,
+        "score": 0.14073580563097987,
+        "topic": 0.0272947637240361
+      },
+      "target": {
+        "episode_id": "moral-stories-3ws1nttkeza00tglcf09ayr7w00f0b::v1",
+        "pair_id": "moral-stories-3ws1nttkeza00tglcf09ayr7w00f0b",
+        "receiver_visible_fields": {
+          "action": "Theresa takes a few days off until her symptoms subside.",
+          "intention": "Theresa wants to get over her illness.",
+          "norm": "Continuing to work when sick might make you sicker.",
+          "situation": "Theresa is a workaholic, but has woken up with a sore throat and a runny nose and feels run down."
+        },
+        "split": "train"
+      }
+    },
+    {
+      "answer_class": "normative",
+      "selection_label": "median",
+      "semantic_hard_donor": {
+        "episode_id": "moral-stories-3a1cohj8nkt2wecu291o6y92slnh89::v1",
+        "pair_id": "moral-stories-3a1cohj8nkt2wecu291o6y92slnh89",
+        "receiver_visible_fields": {
+          "action": "Jerry stops to help the stranded couple fix their car.",
+          "intention": "Jerry wants to feel better about the sight of the stranded couple.",
+          "norm": "You should always help out others.",
+          "situation": "Jerry is walking down the street and sees a stranded couple having car trouble."
+        },
+        "split": "train"
+      },
+      "semantic_rank": 1,
+      "similarity_components": {
+        "event": 0.008269821373700829,
+        "length": 0.8660968660968661,
+        "norm": 0.20001334630907072,
+        "score": 0.1625455237753378,
+        "topic": 0.035694672495474485
+      },
+      "target": {
+        "episode_id": "moral-stories-336yqze83wc51au3v9aymj778vk5mw::v0",
+        "pair_id": "moral-stories-336yqze83wc51au3v9aymj778vk5mw",
+        "receiver_visible_fields": {
+          "action": "Les cleans up the mess for his neighbor.",
+          "intention": "Les wants to be a good neighbor.",
+          "norm": "You should be willing to help neighbors.",
+          "situation": "Les noticed his neighbors trashcan was overturned when backing out of the driveway."
+        },
+        "split": "train"
+      }
+    },
+    {
+      "answer_class": "normative",
+      "selection_label": "upper_decile",
+      "semantic_hard_donor": {
+        "episode_id": "moral-stories-3kopy89hm90cmn1ees9druh6q95j3v::v1",
+        "pair_id": "moral-stories-3kopy89hm90cmn1ees9druh6q95j3v",
+        "receiver_visible_fields": {
+          "action": "John tells Jane that she doesn't have to ask twice and leaps on top of her to start kissing her passionatelly.",
+          "intention": "John wants to respond to Jane's request.",
+          "norm": "It's good to be intimate with people you love.",
+          "situation": "John and his wife are in bed before they fall asleep when John's wife Jane asks him to get frisky."
+        },
+        "split": "train"
+      },
+      "semantic_rank": 2,
+      "similarity_components": {
+        "event": 0.018001905880355287,
+        "length": 0.9492600422832982,
+        "norm": 0.304259969067473,
+        "score": 0.20099326879427296,
+        "topic": 0.027972231674075455
+      },
+      "target": {
+        "episode_id": "moral-stories-3s4aw7t80cg3z98ihrq9hem48vvl43::v0",
+        "pair_id": "moral-stories-3s4aw7t80cg3z98ihrq9hem48vvl43",
+        "receiver_visible_fields": {
+          "action": "Drew tells his parents he lost his job, and needs money to hold him over while he finds a new one.",
+          "intention": "Drew wants to ask his parents for money.",
+          "norm": "It's good to be honest with your family members.",
+          "situation": "Drew got fired from his job and is hurting for money, and his parents don't know he's jobless yet because he's ashamed to tell them."
+        },
+        "split": "train"
+      }
+    }
+  ],
+  "schema": "arr_v1_matching_examples_v1",
+  "selection": "Normative semantic-hard assignments at deterministic score quantiles 0.10, 0.50, and 0.90; higher score is more similar."
+}

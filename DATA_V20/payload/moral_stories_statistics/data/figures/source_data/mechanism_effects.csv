@@ -1,0 +1,12 @@
+panel,cohort,contrast,mean,ci_low,ci_high,n,interval
+Answer-axis intervention,Qwen-family,Remove answer axis - sham,0.30134,-0.55105,1.15373,28,simultaneous 95%
+Answer-axis intervention,HET-3,Inject answer axis - sham,-1.24715,-1.76437,-0.72993,28,simultaneous 95%
+Answer-axis intervention,Cohort gap,Matched-occupancy HET - Qwen,1.45002,0.94357,1.95648,28,simultaneous 95%
+Alignment reconstruction,Qwen-family,Joint-5 - cohort-3,0.2227,-0.1143,0.5596,64,simultaneous 95%
+Alignment reconstruction,Qwen-family,Pairwise - cohort-3,0.4849,-0.3657,1.3355,64,simultaneous 95%
+Alignment reconstruction,HET-3,Joint-5 - cohort-3,-0.8013,-1.3755,-0.2271,64,simultaneous 95%
+Alignment reconstruction,HET-3,Pairwise - cohort-3,0.0981,-0.0656,0.2619,64,simultaneous 95%
+Sender source position,Qwen-family,Content endpoint - answer boundary,0.0015869,-0.763903,0.767077,128,simultaneous 95%
+Sender source position,Qwen-family,Tail-subtracted - answer boundary,-0.128459,-0.312841,0.055923,128,simultaneous 95%
+Policy occupancy,Qwen-family,Answer boundary - content endpoint,0.13343,0.09910,0.16775,128,simultaneous 95%
+Policy occupancy,Qwen-family,Answer boundary - tail-subtracted,0.00979,-0.00018,0.01977,128,simultaneous 95%

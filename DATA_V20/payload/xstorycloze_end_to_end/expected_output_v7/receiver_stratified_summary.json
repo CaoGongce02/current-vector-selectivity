@@ -1,0 +1,86 @@
+{
+  "bootstrap_draws": 10000,
+  "family_size": 7,
+  "independent_unit": "story",
+  "n_story": 96,
+  "receiver_contrasts": [
+    {
+      "contrast": "HET-3|gemma_3_12b_it",
+      "mean": 0.04687498891019948,
+      "n_story": 96,
+      "simultaneous_ci_high": 0.1850338193842392,
+      "simultaneous_ci_low": -0.09128384156384026,
+      "standard_error": 0.049195574115948645
+    },
+    {
+      "contrast": "HET-3|llama_3_2_3b_instruct",
+      "mean": -0.04036456299976473,
+      "n_story": 96,
+      "simultaneous_ci_high": 0.1861031320055359,
+      "simultaneous_ci_low": -0.2668322580050654,
+      "standard_error": 0.08064058038327686
+    },
+    {
+      "contrast": "HET-3|qwen3_8b",
+      "mean": 0.3623046858903409,
+      "n_story": 96,
+      "simultaneous_ci_high": 0.7454460481689186,
+      "simultaneous_ci_low": -0.02083667638823672,
+      "standard_error": 0.13642891460638867
+    },
+    {
+      "contrast": "Qwen-aligned|deepseek_r1_distill_qwen_7b",
+      "mean": 0.0222981881039838,
+      "n_story": 96,
+      "simultaneous_ci_high": 0.1109634999952686,
+      "simultaneous_ci_low": -0.06636712378730099,
+      "standard_error": 0.031571929985908645
+    },
+    {
+      "contrast": "Qwen-aligned|qwen3_14b",
+      "mean": 0.3291015732380615,
+      "n_story": 96,
+      "simultaneous_ci_high": 0.6707315348917599,
+      "simultaneous_ci_low": -0.01252838841563686,
+      "standard_error": 0.12164754175391788
+    },
+    {
+      "contrast": "Qwen-aligned|qwen3_8b",
+      "mean": 0.32682291692942583,
+      "n_story": 96,
+      "simultaneous_ci_high": 0.6657027092873206,
+      "simultaneous_ci_low": -0.012056875428468894,
+      "standard_error": 0.12066826191375932
+    },
+    {
+      "contrast": "shared_qwen3_8b|HET-3_minus_Qwen-aligned",
+      "mean": 0.035481768960915074,
+      "n_story": 96,
+      "simultaneous_ci_high": 0.2489563590237064,
+      "simultaneous_ci_low": -0.17799282110187625,
+      "standard_error": 0.07601399766683135
+    }
+  ],
+  "schema": "xsc96_receiver_stratified_sensitivity_v7",
+  "seed": 2026080306,
+  "status": "post_outcome_secondary",
+  "studentized_max_abs_critical_value": 2.8083589419734043,
+  "system_robust_descriptives": [
+    {
+      "mean": 0.12293837060025857,
+      "median": 0.015625155624547915,
+      "n_story": 96,
+      "positive_story_fraction": 0.5416666666666666,
+      "system": "HET-3",
+      "trimmed_mean_10pct": 0.048477572293188366
+    },
+    {
+      "mean": 0.22607422609049035,
+      "median": 0.04166663169174474,
+      "n_story": 96,
+      "positive_story_fraction": 0.6041666666666666,
+      "system": "Qwen-aligned",
+      "trimmed_mean_10pct": 0.1392895310865457
+    }
+  ]
+}

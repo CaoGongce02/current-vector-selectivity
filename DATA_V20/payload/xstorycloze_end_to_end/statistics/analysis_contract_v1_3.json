@@ -1,0 +1,13 @@
+{
+  "schema": "iicp_xsc96_role_c_analysis_contract_v1_3",
+  "status": "FROZEN_PREOUTCOME_V1_3_PENDING_HANDOFF",
+  "run_namespace": "XSC96_C_statistics_artifact_20260803_preoutcome_v1_3",
+  "base_v1_2_source_manifest_sha256": "dc6c5733196fe961522c5a8bde7022fa477fd822ea472096d70e3d1decd9c15a",
+  "interface_adjudication_sha256": "459fe156f0b6b30a034d811de24a0d69b812a2f9a105f192c7858a20f2051f91",
+  "numeric_gate_freeze_sha256": "1f193ef8fac51a25e8068740d31680efde2f26413b7f8115763f75ad4dbdff59",
+  "algorithm_interface_decision_sha256": "19cfd2940c1c11823615854a7efee0bc820dc7a6e05b0392a4a6d76f0d81e862",
+  "invariants": {"endpoint": "task-native official-gold candidate log-probability margin", "independent_unit": "96 unique story_ids", "resamples": 10000, "seed": 2026080303, "cohort_names_and_order": ["HET-3", "Qwen-aligned"], "practical_margin": 0.1, "sensitivity_neighborhood": [0.05, 0.1, 0.15]},
+  "branch_precedence": ["BOTH_SYSTEMS_CONFIRMED", "HET_ONLY", "QWEN_ONLY", "NEITHER_SUPPORTED", "MIXED_OR_INCONCLUSIVE"],
+  "interaction_reporting": "always separate and never overrides BOTH_SYSTEMS_CONFIRMED",
+  "outcome_access_before_release": false
+}

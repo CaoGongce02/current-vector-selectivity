@@ -1,0 +1,2 @@
+# NumPy is required by the released statistical reconstruction and synthetic tests.
+numpy==2.2.6

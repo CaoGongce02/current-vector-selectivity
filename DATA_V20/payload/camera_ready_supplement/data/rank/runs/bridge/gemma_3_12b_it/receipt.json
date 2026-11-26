@@ -1,0 +1,11 @@
+{
+  "files": {
+    "r2_a05.jsonl": "a9086f1deeea14dda289214694cc62cd6018e1ad4d52799e4852be9dd2ac7401"
+  },
+  "model": "gemma_3_12b_it",
+  "phase": "bridge",
+  "physical_forwards": 1536,
+  "rows": 384,
+  "status": "COMPLETED_PENDING_VERIFICATION",
+  "wall_seconds": 42.59994149208069
+}

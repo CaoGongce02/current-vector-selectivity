@@ -1,0 +1,5 @@
+cohort,contrast,mean,ci_low,ci_high,n,interval
+HET-3,Own residual - semantic-hard residual,1.9127061632,1.3701584596,2.4552538668,64,simultaneous 95%
+HET-3,Own residual - shuffled residual,1.5262044271,1.0825195313,1.9698893229,64,simultaneous 95%
+Qwen-family,Generic answer axis - zero,1.9775390625,1.4821675836,2.4729105414,64,simultaneous 95%
+Qwen-family,Own residual increment over generic,-0.2257486979,-0.6394099248,0.1879125290,64,simultaneous 95%

@@ -1,0 +1,49 @@
+{
+  "schema": "arr_cross_model_control_statistics_v1",
+  "fresh_confirmation": {
+    "independent_unit": "story_pair",
+    "expected_row_count": 4608,
+    "expected_full_cell_count": 144,
+    "pair_count": 64,
+    "cells_per_pair": 18,
+    "variants_per_cell": 2,
+    "shared_pair_draws": true,
+    "bootstrap_seed": 20262906,
+    "bootstrap_replicates": 10000,
+    "interval": "studentized max-absolute-deviation simultaneous 95%",
+    "primary_contrasts": [
+      {
+        "summary_key": "HET_OWN_RESIDUAL_SELECTIVITY_VS_HARD",
+        "cohort": "het3",
+        "arm_a": "generic_plus_own_residual",
+        "arm_b": "generic_plus_semantic_hard_residual",
+        "display_cohort": "HET-3",
+        "display_label": "Own residual - semantic-hard residual"
+      },
+      {
+        "summary_key": "HET_OWN_RESIDUAL_SELECTIVITY_VS_SHUFFLED",
+        "cohort": "het3",
+        "arm_a": "generic_plus_own_residual",
+        "arm_b": "generic_plus_shuffled_residual",
+        "display_cohort": "HET-3",
+        "display_label": "Own residual - shuffled residual"
+      },
+      {
+        "summary_key": "QWEN_GENERIC_ONLY_CAUSAL_EFFECT",
+        "cohort": "qwen_family",
+        "arm_a": "generic_only",
+        "arm_b": "exact_zero",
+        "display_cohort": "Qwen-family",
+        "display_label": "Generic answer axis - zero"
+      },
+      {
+        "summary_key": "QWEN_OWN_RESIDUAL_INCREMENT",
+        "cohort": "qwen_family",
+        "arm_a": "generic_plus_own_residual",
+        "arm_b": "generic_only",
+        "display_cohort": "Qwen-family",
+        "display_label": "Own residual increment over generic"
+      }
+    ]
+  }
+}

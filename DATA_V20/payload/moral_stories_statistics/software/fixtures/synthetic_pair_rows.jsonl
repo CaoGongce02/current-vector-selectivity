@@ -1,0 +1,8 @@
+{"cohort":"fixture","direction":"d1","readout":"A","pair_id":"p1","blinded_variant":0,"arms":{"own":{"gold_margin":1.0},"hard":{"gold_margin":0.0}}}
+{"cohort":"fixture","direction":"d1","readout":"A","pair_id":"p1","blinded_variant":1,"arms":{"own":{"gold_margin":3.0},"hard":{"gold_margin":0.0}}}
+{"cohort":"fixture","direction":"d2","readout":"B","pair_id":"p1","blinded_variant":0,"arms":{"own":{"gold_margin":5.0},"hard":{"gold_margin":0.0}}}
+{"cohort":"fixture","direction":"d2","readout":"B","pair_id":"p1","blinded_variant":1,"arms":{"own":{"gold_margin":7.0},"hard":{"gold_margin":0.0}}}
+{"cohort":"fixture","direction":"d1","readout":"A","pair_id":"p2","blinded_variant":0,"arms":{"own":{"gold_margin":-1.0},"hard":{"gold_margin":0.0}}}
+{"cohort":"fixture","direction":"d1","readout":"A","pair_id":"p2","blinded_variant":1,"arms":{"own":{"gold_margin":1.0},"hard":{"gold_margin":0.0}}}
+{"cohort":"fixture","direction":"d2","readout":"B","pair_id":"p2","blinded_variant":0,"arms":{"own":{"gold_margin":2.0},"hard":{"gold_margin":0.0}}}
+{"cohort":"fixture","direction":"d2","readout":"B","pair_id":"p2","blinded_variant":1,"arms":{"own":{"gold_margin":2.0},"hard":{"gold_margin":0.0}}}

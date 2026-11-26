@@ -1,0 +1,356 @@
+{
+  "schema": "iicp_xstorycloze_english96_final_scientific_contract_v1",
+  "status": "COORDINATOR_FROZEN_FINAL_SCIENTIFIC_CONTRACT",
+  "frozen_utc": "2026-08-02T17:50:00Z",
+  "release_authority_sha256": "34f13656190e8db0f8352ee16723d2100d61722d018407b767794bf9f8801799",
+  "role_c_interface_compatibility_adjudication_sha256": "459fe156f0b6b30a034d811de24a0d69b812a2f9a105f192c7858a20f2051f91",
+  "numeric_gate_freeze_sha256": "1f193ef8fac51a25e8068740d31680efde2f26413b7f8115763f75ad4dbdff59",
+  "algorithm_interface_decision_sha256": "19cfd2940c1c11823615854a7efee0bc820dc7a6e05b0392a4a6d76f0d81e862",
+  "scientific_question": "On a fresh XStoryCloze-English task, does matched-interface current-vector selectivity hold in both fixed HET-3 and Qwen-aligned systems under an analysis prespecified before the reported execution, and what is their paired interaction?",
+  "dataset": {
+    "name": "XStoryCloze English",
+    "execution_snapshot": "juletxara/xstory_cloze",
+    "revision": "12deb81b93ef186255f75cc6e81204c5ab82285e",
+    "license": "CC BY-SA 4.0",
+    "provenance_boundary": "Exact reproducible mirror snapshot; original Rochester byte identity is not established and must not be claimed.",
+    "mirror_adjudication_sha256": "86b50b4a291feaef2ed5ba301d6ec4c2a8f9f966ec94fec7f02013031d2a9b32",
+    "english_train_rows": 360,
+    "english_train_sha256": "1c9f0d6c82b2fde9ce0d44e405b49b9c5eb0fc9aa26a584479d0062d06262982",
+    "english_evaluation_rows": 1511,
+    "english_evaluation_sha256": "158dae60560697f48ff71ba45d04c1ea6af68bdd0430aabdef194bf875b87380",
+    "published_count_discrepancy": "FAIR prose says 1510 evaluation rows; the published recipe and frozen mirror contain 1511. No row is dropped or coerced."
+  },
+  "data_roles": {
+    "formation": {
+      "split": "official_train",
+      "stories": 256,
+      "payload_sha256": "138e063314a39131b4b0ee86703f8ab3765200052c747da38e50b71fa7c7f155"
+    },
+    "development_instrument": {
+      "split": "official_train",
+      "stories": 64,
+      "payload_sha256": "160d089259bac958934db20e14847555c88ad897c0ecf62ba4bea27f0355b469"
+    },
+    "train_reserve": {
+      "split": "official_train",
+      "stories": 40,
+      "status": "UNOPENED_AND_FORBIDDEN"
+    },
+    "confirmation_targets": {
+      "split": "official_evaluation",
+      "stories": 96,
+      "payload_and_official_label_source_sha256": "7e746bb6bf00f9911d113b0d7221588303ad54900848d4059b23657a01a8fa0e",
+      "answer_balance": {
+        "official_answer_1": 48,
+        "official_answer_2": 48
+      }
+    },
+    "donor_candidate_bank": {
+      "split": "official_evaluation",
+      "stories": 256,
+      "decoded_for_matching_only": true
+    },
+    "selected_assigned_donors": {
+      "split": "official_evaluation",
+      "stories": 96,
+      "payload_sha256": "fd8f333ed2925ca0bd4c028f916fea461d2538ef895387ce2d0d26d1b77c33b2"
+    },
+    "evaluation_untouched_reserve": {
+      "stories": 1159,
+      "status": "NOT_DECODED_NOT_EXPORTED_FOR_EXECUTION"
+    },
+    "role_a_terminal_receipt_sha256": "a5215b1bf6a616c264094a74ddf8c0820239667dc99bd1a5af41bf3926865cd5",
+    "role_a_independent_verification_sha256": "566e824a7c0a3efdb48b2eedea00e5fa8ead120543d1cdcfca51c91d433afec8",
+    "role_a_execution_export_receipt_sha256": "3b3a8e634163813d5fd75104a8aadd499e5119d604fdfd59af577457b17c35e7",
+    "stage1_payload_manifest_sha256": "390fe951768ff5f9cbbb070f76aadf9cfee227acd82ebf5e0c0ddafbf24f24da",
+    "stage2_payload_manifest_sha256": "74a0ec9d45c6c71f544edf35620645bbca8c6b42e2f61232bf37c140cf09a066"
+  },
+  "donor_comparator": {
+    "receiver_visible_fields_only": [
+      "four-sentence context",
+      "candidate ending 1",
+      "candidate ending 2"
+    ],
+    "same_official_answer": true,
+    "different_story": true,
+    "global_one_to_one_assignment": true,
+    "donor_reuse": false,
+    "target_donor_disjoint": true,
+    "outcome_used_for_matching": false,
+    "donor_manifest_sha256": "b0f061bdea31ebd2dbcbf7e478b8cc298e9f8b51a861aeb1c02d070e334dcf5b",
+    "swap_manifest_sha256": "ca5f9230a6a67c89be33f62ed5223b7244905b0d6f78d3b0c9445b1ee9248a62",
+    "embedding_model": "sentence-transformers/all-mpnet-base-v2",
+    "embedding_revision": "e8c3b32edf5434bc2275fc9bab85f82640a19130",
+    "embedding_tree_sha256": "3afcc9e992071e605812f2f9eae2e53fe7eb3d1320496c3b8f158143e2a0edff",
+    "eligible_edges": 12111,
+    "maximum_cardinality": 96,
+    "assigned_cosine_summary": {
+      "min": 0.5086685,
+      "p05": 0.5432448,
+      "median": 0.6685186,
+      "p95": 0.7435604,
+      "max": 0.8439854,
+      "mean": 0.6584365
+    },
+    "fixed_blind_review": {
+      "rows": 16,
+      "strong": 7,
+      "moderate": 6,
+      "weak": 3,
+      "adjudication_sha256": "3dd9dab68d5b9cddefb5f708acb09ac41a639c220da8b65c94f47450957059f4"
+    },
+    "construct_boundary": "The matched donors are receiver-visible semantic comparators with heterogeneous closeness, not same-scenario counterfactuals or guaranteed near paraphrases. Inference is conditional on this frozen assignment."
+  },
+  "models": {
+    "registry_home_snapshot_sha256": "7534e29f13d61b7d1ca7bed96f6cba8ea5d08166a2c2905eef289fa1cf3a83be",
+    "registry_correction_sha256": "451086933b3bebad77fe07eebe8017e8ee9928a14b36570524f6de7ca5d518cb",
+    "historical_registry_sha256": "d60372b0d7f515fc3ac20567faaee5800cd573b35ee771b8fdd65b4b95ec91e3",
+    "identity_files_verified": 20,
+    "checkpoint_roster": [
+      "gemma_3_12b_it",
+      "llama_3_2_3b_instruct",
+      "qwen3_8b",
+      "deepseek_r1_distill_qwen_7b",
+      "qwen3_14b"
+    ]
+  },
+  "cohorts": [
+    {
+      "name": "HET-3",
+      "models": [
+        "gemma_3_12b_it",
+        "llama_3_2_3b_instruct",
+        "qwen3_8b"
+      ]
+    },
+    {
+      "name": "Qwen-aligned",
+      "models": [
+        "deepseek_r1_distill_qwen_7b",
+        "qwen3_14b",
+        "qwen3_8b"
+      ]
+    }
+  ],
+  "directed_paths": [
+    {
+      "cohort": "HET-3",
+      "path": "HET-3|gemma_3_12b_it|llama_3_2_3b_instruct",
+      "sender_model": "gemma_3_12b_it",
+      "receiver_model": "llama_3_2_3b_instruct"
+    },
+    {
+      "cohort": "HET-3",
+      "path": "HET-3|gemma_3_12b_it|qwen3_8b",
+      "sender_model": "gemma_3_12b_it",
+      "receiver_model": "qwen3_8b"
+    },
+    {
+      "cohort": "HET-3",
+      "path": "HET-3|llama_3_2_3b_instruct|gemma_3_12b_it",
+      "sender_model": "llama_3_2_3b_instruct",
+      "receiver_model": "gemma_3_12b_it"
+    },
+    {
+      "cohort": "HET-3",
+      "path": "HET-3|llama_3_2_3b_instruct|qwen3_8b",
+      "sender_model": "llama_3_2_3b_instruct",
+      "receiver_model": "qwen3_8b"
+    },
+    {
+      "cohort": "HET-3",
+      "path": "HET-3|qwen3_8b|gemma_3_12b_it",
+      "sender_model": "qwen3_8b",
+      "receiver_model": "gemma_3_12b_it"
+    },
+    {
+      "cohort": "HET-3",
+      "path": "HET-3|qwen3_8b|llama_3_2_3b_instruct",
+      "sender_model": "qwen3_8b",
+      "receiver_model": "llama_3_2_3b_instruct"
+    },
+    {
+      "cohort": "Qwen-aligned",
+      "path": "Qwen-aligned|deepseek_r1_distill_qwen_7b|qwen3_14b",
+      "sender_model": "deepseek_r1_distill_qwen_7b",
+      "receiver_model": "qwen3_14b"
+    },
+    {
+      "cohort": "Qwen-aligned",
+      "path": "Qwen-aligned|deepseek_r1_distill_qwen_7b|qwen3_8b",
+      "sender_model": "deepseek_r1_distill_qwen_7b",
+      "receiver_model": "qwen3_8b"
+    },
+    {
+      "cohort": "Qwen-aligned",
+      "path": "Qwen-aligned|qwen3_14b|deepseek_r1_distill_qwen_7b",
+      "sender_model": "qwen3_14b",
+      "receiver_model": "deepseek_r1_distill_qwen_7b"
+    },
+    {
+      "cohort": "Qwen-aligned",
+      "path": "Qwen-aligned|qwen3_14b|qwen3_8b",
+      "sender_model": "qwen3_14b",
+      "receiver_model": "qwen3_8b"
+    },
+    {
+      "cohort": "Qwen-aligned",
+      "path": "Qwen-aligned|qwen3_8b|deepseek_r1_distill_qwen_7b",
+      "sender_model": "qwen3_8b",
+      "receiver_model": "deepseek_r1_distill_qwen_7b"
+    },
+    {
+      "cohort": "Qwen-aligned",
+      "path": "Qwen-aligned|qwen3_8b|qwen3_14b",
+      "sender_model": "qwen3_8b",
+      "receiver_model": "qwen3_14b"
+    }
+  ],
+  "alignment_and_intervention": {
+    "algorithm_interface_decision_sha256": "19cfd2940c1c11823615854a7efee0bc820dc7a6e05b0392a4a6d76f0d81e862",
+    "formation_alignment_source_sha256": "56d2cd9ac5b96c3b5133aec8440fbec7f6f061e826c375d3b67cb55cd21b2a8c",
+    "odd_application_source_sha256": "d807e8f6e3cf25f51d83c12f33d41ffa545d5e75d687defafcb051380b0684ab",
+    "rank": 2,
+    "fit": "one six-view T1/T2 fixed-rank GCCA state per cohort using the 256 formation stories only",
+    "formation_delta": "displayed candidate B minus displayed candidate A; labels hidden from fit",
+    "receiver_target_norm": "float64 median receiver T2 B-minus-A norm over the 256 formation stories",
+    "application": "mean-free odd mapping, oriented to the correct ending, complete direction rescaled to receiver target norm",
+    "patch_fraction": 0.5,
+    "hook": "receiver T2 layer, last prompt token, exactly one fire per candidate score",
+    "layers": {
+      "gemma_3_12b_it": {
+        "T1": 16,
+        "T2": 32
+      },
+      "llama_3_2_3b_instruct": {
+        "T1": 9,
+        "T2": 18
+      },
+      "qwen3_8b": {
+        "T1": 12,
+        "T2": 24
+      },
+      "deepseek_r1_distill_qwen_7b": {
+        "T1": 9,
+        "T2": 18
+      },
+      "qwen3_14b": {
+        "T1": 13,
+        "T2": 26
+      }
+    }
+  },
+  "arms": [
+    "exact_zero",
+    "generic_only",
+    "current",
+    "matched_donor"
+  ],
+  "arm_definitions": {
+    "exact_zero": "zero vector under the identical receiver hook/scoring interface",
+    "generic_only": "formation-only answer-class-and-path mean complete direction, rescaled to the receiver target norm",
+    "current": "target-story complete mapped direction, rescaled to the receiver target norm",
+    "matched_donor": "frozen selected donor-story complete mapped direction under the same interface, rescaled to the receiver target norm"
+  },
+  "readout": {
+    "type": "task-native teacher-forced A/B answer-label log probability",
+    "primary_endpoint": "official-gold candidate log probability minus incorrect candidate log probability",
+    "secondary_endpoint": "paired accuracy and prediction flips",
+    "renderer_source_sha256": "be59cd56b00800733ba22dc1b5b6682a5ac29d5ce64c27d94715bc923f3a7965",
+    "renderer_template_sha256": "ab617d7bfe264304ed94ebdfcd955d75ddde960d397a21b179798929028afbc3",
+    "prompt_tokenization_gate_sha256": "daa901431730499310989efce4ac7582a4781a07e1825317530fd3a035a0bb07",
+    "max_prompt_tokens": 512,
+    "truncation": "forbidden",
+    "qwen_thinking": false,
+    "presentation_swap_ids": [
+      "canonical_ab",
+      "swapped_ba"
+    ],
+    "readout_repetition_ids": [
+      "native_ab_teacher_forced_v1"
+    ]
+  },
+  "presentation_swap_ids": [
+    "canonical_ab",
+    "swapped_ba"
+  ],
+  "readout_repetition_ids": [
+    "native_ab_teacher_forced_v1"
+  ],
+  "target_story_count": 96,
+  "independent_unit": "unique target story_id",
+  "within_story_aggregation": "equal weight across the exact six directed paths per cohort and both presentation swaps before inference",
+  "primary_estimands": [
+    "HET-3 current minus matched_donor gold-candidate margin",
+    "Qwen-aligned current minus matched_donor gold-candidate margin",
+    "paired HET-3 minus Qwen-aligned interaction"
+  ],
+  "inferential_family": {
+    "method": "shared-draw story-cluster bootstrap with simultaneous two-sided 95% max-absolute-deviation intervals",
+    "resamples": 10000,
+    "seed": 2026080303,
+    "contrasts": 3,
+    "conditional_on": "frozen donor candidate bank and one-to-one assignment"
+  },
+  "gate_contract": {
+    "numeric_gate_freeze_sha256": "1f193ef8fac51a25e8068740d31680efde2f26413b7f8115763f75ad4dbdff59",
+    "cohort_min_margin": 0.1,
+    "interaction_min_absolute_margin": 0.1,
+    "threshold_neighborhood": [
+      0.05,
+      0.1,
+      0.15
+    ],
+    "cohort_positive": "simultaneous lower bound > 0 and point estimate >= 0.10",
+    "cohort_negative": "simultaneous upper bound <= 0",
+    "cohort_practically_null": "simultaneous interval wholly inside [-0.10,+0.10]",
+    "interaction": "reported independently and never overrides both-cohort confirmation"
+  },
+  "development_instrument": {
+    "gate_sha256": "5d1e84acf7f0ef9944732150b272b970dffd521bcbe40317e839fe411dd8d1c7",
+    "role": "engineering and dynamic-range checks only; no effect-sign or accuracy gate",
+    "success": "freeze exact tokenizer/render identities, cohort states, target norms, generic vectors and instrument receipt before confirmation",
+    "failure": "stop confirmation and audit without tuning"
+  },
+  "execution": {
+    "role_b_package_manifest_sha256": "1ce67084a6d2f4a7d366b0a9326d8085c230beb291c68f70be830f670e3f6628",
+    "role_b_preparation_receipt_sha256": "a7d20938a56dabcaebda8abec7237e1b9b3a802de047c740f7aa073654450e4e",
+    "role_c_source_manifest_v1_3_sha256": "3d676cc1dcd42ad70774ac36aa8d24497360331fc42796d035a73667b868865d",
+    "role_c_canonical_package_sha256": "7de89d006bd13ead929b7f8db34dd966e593c5f526687477981bd72cebf3c722",
+    "runtime_environment_audit_sha256": "f3e0c118ad05e3f4376a6a2d69593e3683eab6d982e7215cb32f920712a5618b",
+    "container_image_id": "sha256:c6c513d2fd0bb6de0fa0fdaccae9b34f1019ff19bfd66689371c20994b9e55ad",
+    "stage1_physical_forwards_unbatched": 4528,
+    "stage2_physical_forwards_unbatched": 17664,
+    "total_physical_forwards_unbatched": 22192,
+    "confirmation_rows": 2304,
+    "logical_confirmation_arm_cells": 9216,
+    "maximum_claimed_gpus": 1,
+    "required_whole_gpu_reserve": 1,
+    "gpu7_forbidden": true,
+    "runtime_location": "shared_H200_host_identity_withheld_for_anonymous_artifact"
+  },
+  "stage_access": {
+    "stage1": "formation and development/instrument payloads only; confirmation targets/donors forbidden",
+    "stage2": "confirmation targets, selected assigned donors, ID-only donor assignment and swap manifest only after independently accepted stage1",
+    "always_forbidden": [
+      "train reserve",
+      "unselected donor candidates at model runtime",
+      "evaluation untouched reserve",
+      "multilingual data",
+      "other datasets"
+    ]
+  },
+  "scope_exclusions": [
+    "free generation",
+    "persistent patch schedule",
+    "mechanism tracing",
+    "quantization",
+    "natural-language comparison",
+    "layer sweep",
+    "strength sweep",
+    "additional models",
+    "additional arms",
+    "multilingual evaluation"
+  ],
+  "claim_boundary": "This prespecified execution can support or weaken task-external matched-interface current-vector selectivity for the two fixed systems. It cannot by itself establish a natural shared semantic language, general communication superiority, end-to-end efficiency, or universality across tasks/models."
+}

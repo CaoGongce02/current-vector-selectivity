@@ -1,0 +1,13 @@
+cohort,path,sender_model,receiver_model,mean,ci_low,ci_high,direction,n_stories
+HET-3,HET-3|gemma_3_12b_it|llama_3_2_3b_instruct,gemma_3_12b_it,llama_3_2_3b_instruct,-0.09700519080383163,-0.3181207436636182,0.12411036205595494,crosses_zero,96
+HET-3,HET-3|gemma_3_12b_it|qwen3_8b,gemma_3_12b_it,qwen3_8b,0.3378906263812695,-0.0461481203225374,0.7219293730850764,crosses_zero,96
+HET-3,HET-3|llama_3_2_3b_instruct|gemma_3_12b_it,llama_3_2_3b_instruct,gemma_3_12b_it,0.03971353407623631,-0.10742343201917107,0.1868505001716437,crosses_zero,96
+HET-3,HET-3|llama_3_2_3b_instruct|qwen3_8b,llama_3_2_3b_instruct,qwen3_8b,0.38671874539941237,0.01487875072011996,0.7585587400787048,positive,96
+HET-3,HET-3|qwen3_8b|gemma_3_12b_it,qwen3_8b,gemma_3_12b_it,0.054036443744162645,-0.09411946787785827,0.20219235536618355,crosses_zero,96
+HET-3,HET-3|qwen3_8b|llama_3_2_3b_instruct,qwen3_8b,llama_3_2_3b_instruct,0.016276064804302177,-0.2322967587017829,0.2648488883103873,crosses_zero,96
+Qwen-aligned,Qwen-aligned|deepseek_r1_distill_qwen_7b|qwen3_14b,deepseek_r1_distill_qwen_7b,qwen3_14b,0.37890626961409674,0.021124438320062,0.7366881009081314,positive,96
+Qwen-aligned,Qwen-aligned|deepseek_r1_distill_qwen_7b|qwen3_8b,deepseek_r1_distill_qwen_7b,qwen3_8b,0.3645833332975717,0.018718459066525917,0.7104482075286175,positive,96
+Qwen-aligned,Qwen-aligned|qwen3_14b|deepseek_r1_distill_qwen_7b,qwen3_14b,deepseek_r1_distill_qwen_7b,0.030924479011446238,-0.0571414349468167,0.11899039296970917,crosses_zero,96
+Qwen-aligned,Qwen-aligned|qwen3_14b|qwen3_8b,qwen3_14b,qwen3_8b,0.28906250056127997,-0.04335328339931638,0.6214782845218763,crosses_zero,96
+Qwen-aligned,Qwen-aligned|qwen3_8b|deepseek_r1_distill_qwen_7b,qwen3_8b,deepseek_r1_distill_qwen_7b,0.013671897196521362,-0.0786324755784014,0.10597626997144412,crosses_zero,96
+Qwen-aligned,Qwen-aligned|qwen3_8b|qwen3_14b,qwen3_8b,qwen3_14b,0.27929687686202626,-0.07309190554411149,0.631685659268164,crosses_zero,96

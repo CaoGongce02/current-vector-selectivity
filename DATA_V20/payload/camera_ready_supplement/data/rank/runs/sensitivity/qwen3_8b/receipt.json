@@ -1,0 +1,15 @@
+{
+  "files": {
+    "r2_a025.jsonl": "52f031575ad9efcee39abbbebfebe8fbba103d32d1f4aeaa66d11c7570cc9d8b",
+    "r2_a10.jsonl": "7d1b8cd86039291c546fd25c7014d3c8dcb674ee3a475947817496ab648f9390",
+    "r4_a05.jsonl": "d1e6ba879a96835bbaa83bc7ec978ebd0a84305e0dcbb9a4583dd068039d32be",
+    "r6_a05.jsonl": "e7348d658a81b5a2350cfed678ae3db273a184f8277e1387b438b692205dd55d",
+    "r8_a05.jsonl": "b7fb8fd97670ca8e7715e28e0fe63bb5ce1a1b55b834b6da97face0b7b966a49"
+  },
+  "model": "qwen3_8b",
+  "phase": "sensitivity",
+  "physical_forwards": 15360,
+  "rows": 3840,
+  "status": "COMPLETED_PENDING_VERIFICATION",
+  "wall_seconds": 219.10164594650269
+}

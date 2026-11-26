@@ -1,0 +1,4 @@
+panel,system,contrast,mean,ci_low,ci_high,evidence_status,n_stories
+XStoryCloze-English,HET-3,Current - matched donor,0.12293837060025857,-0.05219726807221216,0.2980740092727293,prespecified primary,96
+XStoryCloze-English,Qwen-aligned,Current - matched donor,0.22607422609049035,0.08238712110435928,0.36976133107662146,prespecified primary,96
+XStoryCloze-English,Paired interaction,HET-3 - Qwen-aligned,-0.10313585549023181,-0.29118917644582826,0.08491746546536462,prespecified primary,96

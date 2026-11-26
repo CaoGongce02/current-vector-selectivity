@@ -1,0 +1,13 @@
+cohort,excluded_role,excluded_model,mean_current_minus_donor,n_stories
+HET-3,sender,gemma_3_12b_it,0.1241861970060284,96
+HET-3,sender,llama_3_2_3b_instruct,0.07779948603147566,96
+HET-3,sender,qwen3_8b,0.16682942876327164,96
+HET-3,receiver,gemma_3_12b_it,0.1609700614452881,96
+HET-3,receiver,llama_3_2_3b_instruct,0.20458983740027023,96
+HET-3,receiver,qwen3_8b,0.0032552129552173756,96
+Qwen-aligned,sender,deepseek_r1_distill_qwen_7b,0.15323893840781844,96
+Qwen-aligned,sender,qwen3_14b,0.259114594242554,96
+Qwen-aligned,sender,qwen3_8b,0.26586914562109865,96
+Qwen-aligned,receiver,deepseek_r1_distill_qwen_7b,0.32796224508374366,96
+Qwen-aligned,receiver,qwen3_14b,0.1745605525167048,96
+Qwen-aligned,receiver,qwen3_8b,0.17569988067102263,96

@@ -1,0 +1,5 @@
+# No third-party packages are required for validate, smoke, tables, figures,
+# hashes, or full-inference --dry-run. Windows PowerShell 5.1 or PowerShell 7+
+# is sufficient.
+# The optional canonical simultaneous-interval verifier requires NumPy. The
+# clean-directory verification used Python 3.12.13 with NumPy 2.3.5.
