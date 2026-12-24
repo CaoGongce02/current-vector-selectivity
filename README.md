@@ -1,6 +1,6 @@
 # Auditing Current-Vector Selectivity in Cross-Model Residual Transfer
 
-Code and data for the EACL 2027 (Findings) paper.
+Findings of EACL 2027 · [Paper](https://arxiv.org/abs/2611.38621) · [PDF](https://arxiv.org/pdf/2611.38621)
 
 - `SOFTWARE_V20/`: analysis, inference, input-reconstruction and validation code, environment pins, licenses, and the
   verification entry point. Start with `SOFTWARE_V20/README.md`.
